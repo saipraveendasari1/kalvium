@@ -23,7 +23,8 @@ export default function App() {
     return localStorage.getItem('kalvium_portal_theme') || 'light';
   });
   const [currentView, setCurrentView] = useState(() => {
-    return localStorage.getItem('kalvium_portal_view') || 'landing';
+    const saved = localStorage.getItem('kalvium_portal_view') || 'landing';
+    return (saved === 'modules' || saved === 'library') ? 'landing' : saved;
   });
   const [selectedSubject, setSelectedSubject] = useState(null);
   const [isSidebarOpenMobile, setIsSidebarOpenMobile] = useState(false);
@@ -145,61 +146,6 @@ export default function App() {
           />
         )}
 
-        {currentView === 'modules' && (
-          <div style={{ padding: '36px', maxWidth: '1000px', margin: '0 auto' }}>
-            <button
-              onClick={() => setCurrentView('landing')}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                background: 'none',
-                border: 'none',
-                color: '#ef4444',
-                fontSize: '14px',
-                fontWeight: 700,
-                cursor: 'pointer',
-                marginBottom: '20px'
-              }}
-            >
-              <ArrowLeft size={16} />
-              <span>Back to My Subjects</span>
-            </button>
-            <h1 style={{ fontSize: '26px', fontWeight: 800, marginBottom: '8px', color: 'var(--text-main)' }}>All Modules</h1>
-            <p style={{ color: 'var(--text-muted)' }}>Browse all academic modules across your enrolled semesters.</p>
-            <div style={{ marginTop: '24px' }}>
-              <OthersSection onSwitchToDevOps={() => setCurrentView('devops-lab')} />
-            </div>
-          </div>
-        )}
-
-        {currentView === 'library' && (
-          <div style={{ padding: '36px', maxWidth: '1000px', margin: '0 auto' }}>
-            <button
-              onClick={() => setCurrentView('landing')}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                background: 'none',
-                border: 'none',
-                color: '#ef4444',
-                fontSize: '14px',
-                fontWeight: 700,
-                cursor: 'pointer',
-                marginBottom: '20px'
-              }}
-            >
-              <ArrowLeft size={16} />
-              <span>Back to My Subjects</span>
-            </button>
-            <h1 style={{ fontSize: '26px', fontWeight: 800, marginBottom: '8px', color: 'var(--text-main)' }}>Subjects Library</h1>
-            <p style={{ color: 'var(--text-muted)' }}>Explore elective courses and additional subject material.</p>
-            <div style={{ marginTop: '24px' }}>
-              <OthersSection onSwitchToDevOps={() => setCurrentView('devops-lab')} />
-            </div>
-          </div>
-        )}
 
         {currentView === 'devops-lab' && (
           <div className="app-container">

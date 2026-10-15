@@ -2,8 +2,6 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { 
   BookOpen, 
-  Layers, 
-  Library, 
   Terminal, 
   ChevronRight, 
   Sparkles,
@@ -24,13 +22,6 @@ export default function KalviumSidebar({
 }) {
   const menuItems = [
     {
-      id: 'all-modules',
-      label: 'All Modules',
-      icon: Layers,
-      view: 'modules',
-      badge: 'Sem 5'
-    },
-    {
       type: 'header',
       label: 'Courseware'
     },
@@ -39,12 +30,6 @@ export default function KalviumSidebar({
       label: 'My Subjects',
       icon: BookOpen,
       view: 'landing'
-    },
-    {
-      id: 'subjects-library',
-      label: 'Subjects Library',
-      icon: Library,
-      view: 'library'
     },
     {
       type: 'header',
