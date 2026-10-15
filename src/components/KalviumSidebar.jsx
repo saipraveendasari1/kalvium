@@ -215,7 +215,7 @@ export default function KalviumSidebar({
           </div>
         </div>
 
-        {/* Bottom Profile Section (No email collection / No login wall) */}
+        {/* Bottom Section with Theme Switcher */}
         <div style={{ padding: '14px', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
           {/* Theme switcher toggle */}
           <div
@@ -224,7 +224,6 @@ export default function KalviumSidebar({
               alignItems: 'center',
               justifyContent: 'space-between',
               padding: '6px 10px',
-              marginBottom: '10px',
               borderRadius: '6px',
               background: 'rgba(255, 255, 255, 0.03)'
             }}
@@ -248,63 +247,6 @@ export default function KalviumSidebar({
               {theme === 'dark' ? <Moon size={12} color="#60a5fa" /> : <Sun size={12} color="#f59e0b" />}
               <span>{theme === 'dark' ? 'Dark' : 'Light'}</span>
             </button>
-          </div>
-
-          {/* Student Profile Card (Matching Screenshot) */}
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: '10px',
-              padding: '8px',
-              borderRadius: '8px',
-              backgroundColor: 'rgba(255, 255, 255, 0.04)'
-            }}
-          >
-            {/* Initials Avatar "SP" */}
-            <div
-              style={{
-                width: '34px',
-                height: '34px',
-                borderRadius: '50%',
-                backgroundColor: '#3f3f46',
-                color: '#ffffff',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                fontSize: '12px',
-                fontWeight: 800,
-                flexShrink: 0
-              }}
-            >
-              SP
-            </div>
-
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div
-                style={{
-                  fontSize: '13px',
-                  fontWeight: 700,
-                  color: '#ffffff',
-                  whiteSpace: 'nowrap',
-                  overflow: 'hidden',
-                  textOverflow: 'ellipsis'
-                }}
-              >
-                Dasari Sai Praveen
-              </div>
-              <div
-                style={{
-                  fontSize: '11px',
-                  color: '#71717a',
-                  whiteSpace: 'nowrap',
-                  overflow: 'hidden',
-                  textOverflow: 'ellipsis'
-                }}
-              >
-                Student • Free Access
-              </div>
-            </div>
           </div>
         </div>
       </aside>
