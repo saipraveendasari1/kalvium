@@ -89,18 +89,30 @@ export default function JenkinsSimulator() {
         }, (index + 1) * 200);
       });
     } else if (selectedJob === '03-python-app-ci') {
+      const isLinux = runnerOs === 'linux';
+      const wsPath = isLinux
+        ? '/var/lib/jenkins/workspace/03-python-app-ci'
+        : 'C:\\ProgramData\\Jenkins\\.jenkins\\workspace\\03-python-app-ci';
+      const pyExec = isLinux ? '/usr/bin/python3' : 'python';
+
       if (injectMathBug) {
         logsSequence = [
           `Started by user sai`,
           `Running as SYSTEM`,
-          `Building in workspace C:\\ProgramData\\Jenkins\\.jenkins\\workspace\\03-python-app-ci`,
-          `[STEP 1] Checking Python Runtime...`,
+          `Building in workspace ${wsPath}`,
+          isLinux ? `[03-python-app-ci] $ /bin/sh -xe /tmp/jenkins8921.sh` : `[03-python-app-ci] $ cmd /c call C:\\Users\\TEMP\\jenkins8921.bat`,
+          isLinux ? `+ echo [STEP 1] Checking Python Runtime...` : `[STEP 1] Checking Python Runtime...`,
+          isLinux ? `+ which python3` : ``,
+          isLinux ? `/usr/bin/python3` : ``,
+          isLinux ? `+ ${pyExec} --version` : ``,
           `Python 3.11.4`,
-          `[STEP 2] Checking Syntax and Compilation...`,
+          isLinux ? `+ echo [STEP 2] Checking Syntax and Compilation...` : `[STEP 2] Checking Syntax and Compilation...`,
+          isLinux ? `+ ${pyExec} -m compileall sample-app` : ``,
           `Listing 'sample-app'...`,
           `Compiling 'sample-app/app.py'...`,
           `Compiling 'sample-app/test_app.py'...`,
-          `[STEP 3] Running Automated Unit Tests...`,
+          isLinux ? `+ echo [STEP 3] Running Automated Unit Tests...` : `[STEP 3] Running Automated Unit Tests...`,
+          isLinux ? `+ cd sample-app && ${pyExec} -m unittest test_app.py` : ``,
           `======================================================================`,
           `FAIL: test_add (test_app.TestApp)`,
           `----------------------------------------------------------------------`,
@@ -111,9 +123,9 @@ export default function JenkinsSimulator() {
           `----------------------------------------------------------------------`,
           `Ran 5 tests in 0.001s`,
           `FAILED (failures=1)`,
-          `Build step 'Execute batch/shell' marked build as failure`,
+          `Build step 'Execute ${isLinux ? 'shell' : 'batch'}' marked build as failure`,
           `Finished: FAILURE`
-        ];
+        ].filter(Boolean);
 
         logsSequence.forEach((log, index) => {
           setTimeout(() => {
@@ -129,21 +141,27 @@ export default function JenkinsSimulator() {
         logsSequence = [
           `Started by user sai`,
           `Running as SYSTEM`,
-          `Building in workspace C:\\ProgramData\\Jenkins\\.jenkins\\workspace\\03-python-app-ci`,
-          `[STEP 1] Checking Python Runtime...`,
+          `Building in workspace ${wsPath}`,
+          isLinux ? `[03-python-app-ci] $ /bin/sh -xe /tmp/jenkins8921.sh` : `[03-python-app-ci] $ cmd /c call C:\\Users\\TEMP\\jenkins8921.bat`,
+          isLinux ? `+ echo [STEP 1] Checking Python Runtime...` : `[STEP 1] Checking Python Runtime...`,
+          isLinux ? `+ which python3` : ``,
+          isLinux ? `/usr/bin/python3` : ``,
+          isLinux ? `+ ${pyExec} --version` : ``,
           `Python 3.11.4`,
-          `[STEP 2] Checking Syntax and Compilation...`,
+          isLinux ? `+ echo [STEP 2] Checking Syntax and Compilation...` : `[STEP 2] Checking Syntax and Compilation...`,
+          isLinux ? `+ ${pyExec} -m compileall sample-app` : ``,
           `Listing 'sample-app'...`,
           `Compiling 'sample-app/app.py'...`,
           `Compiling 'sample-app/test_app.py'...`,
-          `[STEP 3] Running Automated Unit Tests...`,
+          isLinux ? `+ echo [STEP 3] Running Automated Unit Tests...` : `[STEP 3] Running Automated Unit Tests...`,
+          isLinux ? `+ cd sample-app && ${pyExec} -m unittest test_app.py` : ``,
           `.....`,
           `----------------------------------------------------------------------`,
           `Ran 5 tests in 0.002s`,
           `OK`,
           `Process exited with code 0`,
           `Finished: SUCCESS`
-        ];
+        ].filter(Boolean);
 
         logsSequence.forEach((log, index) => {
           setTimeout(() => {

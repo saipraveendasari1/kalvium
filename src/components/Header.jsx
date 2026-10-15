@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Sun, Moon, Terminal, Server } from 'lucide-react';
+import { Sun, Moon, Terminal, Server, Layers, Sparkles } from 'lucide-react';
 
 export default function Header({
   theme,
@@ -8,7 +8,9 @@ export default function Header({
   activeTab,
   setActiveTab,
   completedSteps,
-  totalSteps
+  totalSteps,
+  activeSubject = 'devops',
+  setActiveSubject = () => {}
 }) {
   const progressPercent = Math.round((completedSteps.size / totalSteps) * 100);
 
@@ -52,7 +54,9 @@ export default function Header({
           whileHover={{ scale: 1.02 }}
           style={{ display: 'flex', alignItems: 'center', gap: '12px', cursor: 'pointer' }}
           onClick={() => {
-            setActiveTab('lab1');
+            if (activeSubject === 'devops') {
+              setActiveTab('lab1');
+            }
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
         >
@@ -61,80 +65,152 @@ export default function Header({
               width: '40px',
               height: '40px',
               borderRadius: '12px',
-              background: 'linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)',
+              background: activeSubject === 'devops' 
+                ? 'linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)' 
+                : 'linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              boxShadow: '0 4px 18px rgba(59, 130, 246, 0.45)',
-              color: '#ffffff'
+              boxShadow: activeSubject === 'devops' 
+                ? '0 4px 18px rgba(59, 130, 246, 0.45)' 
+                : '0 4px 18px rgba(139, 92, 246, 0.45)',
+              color: '#ffffff',
+              transition: 'background 0.3s ease'
             }}
           >
-            <Terminal size={20} strokeWidth={2.5} />
+            {activeSubject === 'devops' ? <Terminal size={20} strokeWidth={2.5} /> : <Layers size={20} strokeWidth={2.5} />}
           </div>
           <div>
             <div style={{ fontSize: '17px', fontWeight: 800, letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span>Jenkins DevOps Lab</span>
+              <span>{activeSubject === 'devops' ? 'DevOps Lab' : 'Others Subject'}</span>
               <span
                 style={{
                   fontSize: '11px',
                   fontWeight: 700,
                   padding: '2px 8px',
                   borderRadius: '9999px',
-                  background: 'rgba(59, 130, 246, 0.15)',
-                  color: 'var(--primary)',
+                  background: activeSubject === 'devops' ? 'rgba(59, 130, 246, 0.15)' : 'rgba(139, 92, 246, 0.15)',
+                  color: activeSubject === 'devops' ? 'var(--primary)' : '#a78bfa',
                   border: '1px solid var(--border-accent)'
                 }}
               >
-                v2.580.1
+                {activeSubject === 'devops' ? 'v2.580.1' : 'Workspace'}
               </span>
             </div>
             <div style={{ fontSize: '12px', color: 'var(--text-dim)', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Server size={12} />
-              <span>localhost:8000 &bull; sai</span>
+              <span>{activeSubject === 'devops' ? 'Jenkins • localhost:8000' : 'Subject Hub • Ready'}</span>
             </div>
           </div>
         </motion.div>
 
-        {/* Quick Nav Links */}
-        <div
-          className="header-nav-links"
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: '4px',
-            background: 'var(--bg-card)',
-            padding: '4px',
-            borderRadius: 'var(--radius-full)',
-            border: '1px solid var(--border-subtle)'
-          }}
-        >
-          {navItems.map((item) => {
-            const isActive = activeTab === item.id;
-            return (
-              <button
-                key={item.id}
-                onClick={() => {
-                  setActiveTab(item.id);
-                  const el = document.getElementById(item.id);
-                  if (el) el.scrollIntoView({ behavior: 'smooth' });
-                }}
-                style={{
-                  padding: '6px 12px',
-                  borderRadius: 'var(--radius-full)',
-                  background: isActive ? 'var(--primary-gradient)' : 'transparent',
-                  border: 'none',
-                  color: isActive ? '#ffffff' : 'var(--text-muted)',
-                  fontSize: '12.5px',
-                  fontWeight: isActive ? 800 : 600,
-                  cursor: 'pointer',
-                  transition: 'all 0.2s ease',
-                  boxShadow: isActive ? '0 2px 10px rgba(59, 130, 246, 0.4)' : 'none'
-                }}
-              >
-                {item.label}
-              </button>
-            );
-          })}
+        {/* Center: Subject Switcher & Lab Links */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
+          {/* Top-level Subject Switcher Pills in Header */}
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '4px',
+              background: 'var(--bg-card)',
+              padding: '3px',
+              borderRadius: 'var(--radius-full)',
+              border: '1px solid var(--border-medium)',
+              boxShadow: 'var(--shadow-sm)'
+            }}
+          >
+            <button
+              onClick={() => setActiveSubject('devops')}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                padding: '6px 14px',
+                borderRadius: 'var(--radius-full)',
+                border: 'none',
+                background: activeSubject === 'devops' 
+                  ? 'linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)' 
+                  : 'transparent',
+                color: activeSubject === 'devops' ? '#ffffff' : 'var(--text-muted)',
+                fontWeight: activeSubject === 'devops' ? 800 : 600,
+                fontSize: '12.5px',
+                cursor: 'pointer',
+                transition: 'all 0.2s ease',
+                boxShadow: activeSubject === 'devops' ? '0 2px 10px rgba(59, 130, 246, 0.4)' : 'none'
+              }}
+            >
+              <Terminal size={14} />
+              <span>DevOps</span>
+            </button>
+
+            <button
+              onClick={() => setActiveSubject('others')}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                padding: '6px 14px',
+                borderRadius: 'var(--radius-full)',
+                border: 'none',
+                background: activeSubject === 'others' 
+                  ? 'linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%)' 
+                  : 'transparent',
+                color: activeSubject === 'others' ? '#ffffff' : 'var(--text-muted)',
+                fontWeight: activeSubject === 'others' ? 800 : 600,
+                fontSize: '12.5px',
+                cursor: 'pointer',
+                transition: 'all 0.2s ease',
+                boxShadow: activeSubject === 'others' ? '0 2px 10px rgba(139, 92, 246, 0.4)' : 'none'
+              }}
+            >
+              <Layers size={14} />
+              <span>Others</span>
+            </button>
+          </div>
+
+          {/* Quick Nav Links (When DevOps is active) */}
+          {activeSubject === 'devops' && (
+            <div
+              className="header-nav-links"
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: '4px',
+                background: 'var(--bg-card)',
+                padding: '4px',
+                borderRadius: 'var(--radius-full)',
+                border: '1px solid var(--border-subtle)'
+              }}
+            >
+              {navItems.map((item) => {
+                const isActive = activeTab === item.id;
+                return (
+                  <button
+                    key={item.id}
+                    onClick={() => {
+                      setActiveTab(item.id);
+                      const el = document.getElementById(item.id);
+                      if (el) el.scrollIntoView({ behavior: 'smooth' });
+                    }}
+                    style={{
+                      padding: '6px 12px',
+                      borderRadius: 'var(--radius-full)',
+                      background: isActive ? 'var(--primary-gradient)' : 'transparent',
+                      border: 'none',
+                      color: isActive ? '#ffffff' : 'var(--text-muted)',
+                      fontSize: '12px',
+                      fontWeight: isActive ? 800 : 600,
+                      cursor: 'pointer',
+                      transition: 'all 0.2s ease',
+                      boxShadow: isActive ? '0 2px 10px rgba(59, 130, 246, 0.4)' : 'none'
+                    }}
+                  >
+                    {item.label}
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
 
         {/* Right Section */}

@@ -675,35 +675,75 @@ if __name__ == '__main__':
         instructions: [
           {
             type: "item",
-            text: "Scroll to Build Steps -> Click",
+            text: "Scroll down to the Build Steps section -> Click",
             target: "Add build step",
-            afterTarget: "and choose your operating system runner."
+            afterTarget: "and select 'Execute Windows batch command' (Windows) or 'Execute shell' (Linux / Mac)."
+          },
+          {
+            type: "item",
+            text: "🪟 Windows Users: Open Command Prompt and run",
+            badge: "where python",
+            afterBadge: "to verify your executable path, then paste the Windows batch commands below."
+          },
+          {
+            type: "item",
+            text: "🐧 Linux & macOS Users: Open terminal and run",
+            badge: "which python3",
+            afterBadge: "to get your path (e.g. /usr/bin/python3), then paste the shell script below."
           }
         ],
         codeSnippets: {
           windows: {
             title: "Windows Students (Execute Windows batch command)",
-            code: `echo [STEP 1] Checking Python Runtime...
+            code: `@echo off
+REM ==============================================================================
+REM WINDOWS STUDENTS: Run Python unit tests
+REM If 'python' is in PATH, use 'python'.
+REM If needed, find your path in cmd: where python
+REM ==============================================================================
+
+echo [STEP 1] Checking Python Runtime...
 python --version
 
 echo [STEP 2] Checking Syntax and Compilation...
-python -m compileall "C:\\Users\\SAI PRAVEEN\\Downloads\\devops\\sample-app"
+python -m compileall "sample-app"
 
 echo [STEP 3] Running Automated Unit Tests...
-cd "C:\\Users\\SAI PRAVEEN\\Downloads\\devops\\sample-app"
+cd "sample-app"
 python -m unittest test_app.py`
           },
           linux: {
-            title: "Linux / Mac Students (Execute shell)",
-            code: `echo "[STEP 1] Checking Python Runtime..."
+            title: "Linux / Mac Students (Execute shell) — Python 3 Path Finder & Runner",
+            code: `# ==============================================================================
+# LINUX / MAC STUDENTS: Python 3 Configuration Guide
+# ------------------------------------------------------------------------------
+# SCENARIO 1: IF YOU ALREADY KNOW YOUR PYTHON PATH (or python3 is in PATH):
+#    Directly follow the comments and use 'python3' as shown below.
+#
+# SCENARIO 2: IF YOU DO NOT KNOW YOUR PYTHON PATH (or Jenkins says 'command not found'):
+#    1. Open your local Linux / Mac terminal and run:
+#       $ which python3
+#    2. Terminal output will show your exact path, e.g.: /usr/bin/python3
+#    3. Copy that path and replace 'python3' with your exact path:
+#       (e.g., /usr/bin/python3 -m unittest test_app.py)
+# ==============================================================================
+
+echo "[STEP 1] Checking Python Runtime..."
+# If python3 is in PATH:
 python3 --version
+# OR with exact path found via 'which python3':
+# /usr/bin/python3 --version
 
 echo "[STEP 2] Checking Syntax and Compilation..."
-python3 -m compileall /path/to/devops/sample-app
+python3 -m compileall sample-app
+# OR with exact path:
+# /usr/bin/python3 -m compileall sample-app
 
 echo "[STEP 3] Running Automated Unit Tests..."
-cd /path/to/devops/sample-app
-python3 -m unittest test_app.py`
+cd sample-app
+python3 -m unittest test_app.py
+# OR with exact path:
+# /usr/bin/python3 -m unittest test_app.py`
           }
         },
         screenshot: {

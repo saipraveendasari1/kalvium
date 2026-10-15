@@ -10,13 +10,27 @@ import JenkinsSimulator from './components/JenkinsSimulator';
 import LightboxModal from './components/LightboxModal';
 import Footer from './components/Footer';
 import CodeBox from './components/CodeBox';
-import { Code, CheckCircle2, GitBranch, AlertTriangle } from 'lucide-react';
+import SubjectSwitcher from './components/SubjectSwitcher';
+import KalviumSidebar from './components/KalviumSidebar';
+import MySubjectsLanding from './components/MySubjectsLanding';
+import FloatingChatWidget from './components/FloatingChatWidget';
+import SubjectDetailView from './components/SubjectDetailView';
+import PythonPathHelper from './components/PythonPathHelper';
+import { Code, CheckCircle2, GitBranch, AlertTriangle, ArrowLeft } from 'lucide-react';
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('jenkins_lab_theme') || 'dark';
+    return localStorage.getItem('kalvium_portal_theme') || 'light';
   });
+  const [currentView, setCurrentView] = useState(() => {
+    return localStorage.getItem('kalvium_portal_view') || 'landing';
+  });
+  const [selectedSubject, setSelectedSubject] = useState(null);
+  const [isSidebarOpenMobile, setIsSidebarOpenMobile] = useState(false);
   const [activeTab, setActiveTab] = useState('lab1');
+  const [activeSubject, setActiveSubject] = useState(() => {
+    return localStorage.getItem('jenkins_lab_subject') || 'devops';
+  });
   const [searchQuery, setSearchQuery] = useState('');
   const [lightboxScreenshot, setLightboxScreenshot] = useState(null);
 
@@ -32,8 +46,16 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('jenkins_lab_theme', theme);
+    localStorage.setItem('kalvium_portal_theme', theme);
   }, [theme]);
+
+  useEffect(() => {
+    localStorage.setItem('kalvium_portal_view', currentView);
+  }, [currentView]);
+
+  useEffect(() => {
+    localStorage.setItem('jenkins_lab_subject', activeSubject);
+  }, [activeSubject]);
 
   useEffect(() => {
     localStorage.setItem(
@@ -80,40 +102,201 @@ export default function App() {
   };
 
   return (
-    <div className="app-container">
-      {/* Header */}
-      <Header
+    <div className="portal-layout">
+      {/* Kalvium Left Sidebar */}
+      <KalviumSidebar
+        currentView={currentView}
+        setCurrentView={setCurrentView}
         theme={theme}
         toggleTheme={toggleTheme}
-        activeTab={activeTab}
-        setActiveTab={setActiveTab}
-        completedSteps={completedSteps}
-        totalSteps={totalSteps}
+        isOpen={isSidebarOpenMobile}
+        setIsOpen={setIsSidebarOpenMobile}
       />
 
-      {/* Hero */}
-      <Hero
-        searchQuery={searchQuery}
-        setSearchQuery={setSearchQuery}
-        onLaunchSimulator={() => {
-          setActiveTab('simulator');
-          window.scrollTo({ top: 300, behavior: 'smooth' });
-        }}
-      />
+      {/* Main Content Area */}
+      <div className="portal-main-area">
+        {currentView === 'landing' && (
+          <MySubjectsLanding
+            onSelectSubject={(sub) => {
+              if (sub.id === 'others' || sub.isOthers) {
+                setActiveSubject('others');
+                setCurrentView('devops-lab');
+              } else {
+                setSelectedSubject(sub);
+                setCurrentView('subject-detail');
+              }
+            }}
+            onOpenDevOpsLab={() => {
+              setActiveSubject('devops');
+              setCurrentView('devops-lab');
+            }}
+            onSelectOthers={() => {
+              setActiveSubject('others');
+              setCurrentView('devops-lab');
+            }}
+            onToggleSidebarMobile={() => setIsSidebarOpenMobile(true)}
+          />
+        )}
 
-      <main className="content-wrapper">
-        {/* Progress Completion Tracker */}
-        <ProgressBar
-          completedSteps={completedSteps}
-          totalSteps={totalSteps}
-          resetProgress={resetProgress}
-        />
+        {currentView === 'subject-detail' && (
+          <SubjectDetailView
+            subject={selectedSubject}
+            onBackToLanding={() => setCurrentView('landing')}
+          />
+        )}
 
-        {/* Tab Navigation */}
-        <TabNavigation
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
+        {currentView === 'modules' && (
+          <div style={{ padding: '36px', maxWidth: '1000px', margin: '0 auto' }}>
+            <button
+              onClick={() => setCurrentView('landing')}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                background: 'none',
+                border: 'none',
+                color: '#ef4444',
+                fontSize: '14px',
+                fontWeight: 700,
+                cursor: 'pointer',
+                marginBottom: '20px'
+              }}
+            >
+              <ArrowLeft size={16} />
+              <span>Back to My Subjects</span>
+            </button>
+            <h1 style={{ fontSize: '26px', fontWeight: 800, marginBottom: '8px', color: 'var(--text-main)' }}>All Modules</h1>
+            <p style={{ color: 'var(--text-muted)' }}>Browse all academic modules across your enrolled semesters.</p>
+            <div style={{ marginTop: '24px' }}>
+              <OthersSection onSwitchToDevOps={() => setCurrentView('devops-lab')} />
+            </div>
+          </div>
+        )}
+
+        {currentView === 'library' && (
+          <div style={{ padding: '36px', maxWidth: '1000px', margin: '0 auto' }}>
+            <button
+              onClick={() => setCurrentView('landing')}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                background: 'none',
+                border: 'none',
+                color: '#ef4444',
+                fontSize: '14px',
+                fontWeight: 700,
+                cursor: 'pointer',
+                marginBottom: '20px'
+              }}
+            >
+              <ArrowLeft size={16} />
+              <span>Back to My Subjects</span>
+            </button>
+            <h1 style={{ fontSize: '26px', fontWeight: 800, marginBottom: '8px', color: 'var(--text-main)' }}>Subjects Library</h1>
+            <p style={{ color: 'var(--text-muted)' }}>Explore elective courses and additional subject material.</p>
+            <div style={{ marginTop: '24px' }}>
+              <OthersSection onSwitchToDevOps={() => setCurrentView('devops-lab')} />
+            </div>
+          </div>
+        )}
+
+        {currentView === 'devops-lab' && (
+          <div className="app-container">
+            {/* Top Return Banner */}
+            <div
+              style={{
+                padding: '12px 24px',
+                backgroundColor: 'var(--bg-surface-elevated)',
+                borderBottom: '1px solid var(--border-medium)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '12px',
+                position: 'sticky',
+                top: 0,
+                zIndex: 101
+              }}
+            >
+              <button
+                onClick={() => setCurrentView('landing')}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  background: 'none',
+                  border: 'none',
+                  color: '#ef4444',
+                  fontWeight: 800,
+                  fontSize: '13.5px',
+                  cursor: 'pointer'
+                }}
+              >
+                <ArrowLeft size={16} />
+                <span>← Back to My Subjects</span>
+              </button>
+
+              <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
+                <img
+                  src="/kalvium-logo.png"
+                  alt="Kalvium"
+                  style={{ height: '20px', width: 'auto', objectFit: 'contain' }}
+                />
+                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13px', color: 'var(--text-dim)' }}>
+                  <span>Semester 5</span>
+                  <span>&bull;</span>
+                  <strong style={{ color: 'var(--text-main)' }}>
+                    {activeSubject === 'devops' ? 'DevOps Foundations' : 'Others'}
+                  </strong>
+                </div>
+              </div>
+            </div>
+
+            {/* Header */}
+            <Header
+              theme={theme}
+              toggleTheme={toggleTheme}
+              activeTab={activeTab}
+              setActiveTab={setActiveTab}
+              completedSteps={completedSteps}
+              totalSteps={totalSteps}
+              activeSubject={activeSubject}
+              setActiveSubject={setActiveSubject}
+            />
+
+            {/* Subject Switcher Bar */}
+            <div className="content-wrapper" style={{ paddingTop: '8px' }}>
+              <SubjectSwitcher
+                activeSubject={activeSubject}
+                setActiveSubject={setActiveSubject}
+              />
+            </div>
+
+            {activeSubject === 'devops' ? (
+              <>
+          {/* Hero */}
+          <Hero
+            searchQuery={searchQuery}
+            setSearchQuery={setSearchQuery}
+            onLaunchSimulator={() => {
+              setActiveTab('simulator');
+              window.scrollTo({ top: 300, behavior: 'smooth' });
+            }}
+          />
+
+          <main className="content-wrapper">
+            {/* Progress Completion Tracker */}
+            <ProgressBar
+              completedSteps={completedSteps}
+              totalSteps={totalSteps}
+              resetProgress={resetProgress}
+            />
+
+            {/* Tab Navigation */}
+            <TabNavigation
+              activeTab={activeTab}
+              setActiveTab={setActiveTab}
+            />
 
         {/* Search Status Notice */}
         {searchQuery && (
@@ -445,6 +628,9 @@ export default function App() {
               </div>
             </div>
 
+            {/* Linux & Python 3 Path Finder Helper */}
+            <PythonPathHelper />
+
             {filterSteps(LAB_DATA.lab3.steps).map((step, idx) => (
               <StepCard
                 key={step.id}
@@ -694,15 +880,27 @@ export default function App() {
           </section>
         )}
       </main>
+    </>
+  ) : (
+    <main className="content-wrapper" style={{ paddingTop: '12px' }}>
+      <OthersSection onSwitchToDevOps={() => setActiveSubject('devops')} />
+    </main>
+  )}
 
-      {/* Lightbox Modal */}
-      <LightboxModal
-        screenshot={lightboxScreenshot}
-        onClose={() => setLightboxScreenshot(null)}
-      />
+            {/* Lightbox Modal */}
+            <LightboxModal
+              screenshot={lightboxScreenshot}
+              onClose={() => setLightboxScreenshot(null)}
+            />
 
-      {/* Footer */}
-      <Footer />
+            {/* Footer */}
+            <Footer />
+          </div>
+        )}
+
+        {/* Floating Support & Chat Widget (Red Circle at Bottom Right) */}
+        <FloatingChatWidget onOpenDevOpsLab={() => setCurrentView('devops-lab')} />
+      </div>
     </div>
   );
 }

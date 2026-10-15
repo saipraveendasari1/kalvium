@@ -46,32 +46,69 @@
 }
 
 [data-theme="light"] {
-  --bg-app: #f4f6fb;
-  --bg-surface: rgba(255, 255, 255, 0.85);
+  --bg-app: #fbfcfd;
+  --bg-surface: #ffffff;
   --bg-surface-elevated: #ffffff;
-  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-card: #ffffff;
   --bg-card-hover: #ffffff;
-  --bg-glass: rgba(255, 255, 255, 0.85);
+  --bg-glass: rgba(255, 255, 255, 0.95);
   --bg-code: #0f172a;
 
-  --text-main: #0f172a;
-  --text-muted: #475569;
-  --text-dim: #94a3b8;
+  --text-main: #18181b;
+  --text-muted: #52525b;
+  --text-dim: #71717a;
 
-  --border-subtle: rgba(0, 0, 0, 0.08);
-  --border-medium: rgba(0, 0, 0, 0.12);
-  --border-accent: rgba(37, 99, 235, 0.35);
+  --border-subtle: #f4f4f5;
+  --border-medium: #e4e4e7;
+  --border-accent: rgba(239, 68, 68, 0.35);
 
-  --primary: #2563eb;
-  --primary-hover: #1d4ed8;
-  --primary-glow: rgba(37, 99, 235, 0.2);
-  --primary-gradient: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  --primary: #ef4444;
+  --primary-hover: #dc2626;
+  --primary-glow: rgba(239, 68, 68, 0.2);
+  --primary-gradient: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
 
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
-  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.1);
-  --shadow-glow: 0 0 30px rgba(37, 99, 235, 0.15);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 12px 30px rgba(0, 0, 0, 0.08);
+  --shadow-glow: 0 0 25px rgba(239, 68, 68, 0.15);
   --shadow-purple-glow: 0 0 30px rgba(139, 92, 246, 0.15);
+}
+
+/* Portal Layout Styles */
+.portal-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.portal-main-area {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-app);
+  overflow-y: auto;
+  height: 100vh;
+}
+
+@media (max-width: 1024px) {
+  .kalvium-sidebar {
+    position: fixed !important;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    transform: translateX(-100%);
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
+  }
+  .kalvium-sidebar.open {
+    transform: translateX(0);
+  }
+  .sidebar-close-btn {
+    display: block !important;
+  }
+  .mobile-sidebar-toggle {
+    display: flex !important;
+  }
 }
 
 /* ========================================================
@@ -96,6 +133,9 @@ body {
   overflow-x: hidden;
   transition: background-color 0.3s ease, color 0.3s ease;
   position: relative;
+}
+
+[data-theme="dark"] body {
   background-image: 
     radial-gradient(circle at 15% 15%, rgba(59, 130, 246, 0.12) 0%, transparent 40%),
     radial-gradient(circle at 85% 85%, rgba(139, 92, 246, 0.12) 0%, transparent 40%),
