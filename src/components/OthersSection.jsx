@@ -13,6 +13,7 @@ import {
   Divide,
   Percent,
   Binary,
+  Search,
   ArrowRight,
   ArrowLeft,
   ChevronRight,
@@ -32,65 +33,96 @@ import {
   PercentagesVisualizer,
   CodingDecodingVisualizer
 } from './aptitude/TopicVisualizers';
+import {
+  NumbersVisualizer,
+  TimeWorkVisualizer,
+  SpeedDistanceVisualizer,
+  AlligationVisualizer,
+  VennSyllogismVisualizer,
+  ProgressionsVisualizer,
+  CubesDiceVisualizer,
+  CountingFiguresVisualizer,
+  PnCProbabilityVisualizer,
+  TrigGeometryVisualizer,
+  QuadraticLogVisualizer
+} from './aptitude/ExtendedVisualizers';
 import { EXTRA_APTITUDE_TOPICS } from '../data/aptitudeTopicsConfig';
+import { EXTENDED_APTITUDE_CATALOG } from '../data/extendedAptitudeCatalog';
+
+const EXT_VISUALIZERS = {
+  numbers: NumbersVisualizer,
+  timework: TimeWorkVisualizer,
+  speed: SpeedDistanceVisualizer,
+  alligation: AlligationVisualizer,
+  venn: VennSyllogismVisualizer,
+  progressions: ProgressionsVisualizer,
+  cubes: CubesDiceVisualizer,
+  counting: CountingFiguresVisualizer,
+  pnc: PnCProbabilityVisualizer,
+  trig: TrigGeometryVisualizer,
+  quadratic: QuadraticLogVisualizer
+};
 
 export default function OthersSection({ onSwitchToDevOps }) {
-  const [selectedTopic, setSelectedTopic] = useState(null); // null | 'calendars'
+  const [selectedTopic, setSelectedTopic] = useState(null);
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedCategory, setSelectedCategory] = useState('All');
 
-  const topics = [
+  const coreTopics = [
     {
       id: 'calendars',
       title: 'Calendars',
+      category: 'Quantitative',
       tag: 'Session 07 • Quantitative Aptitude',
       icon: Calendar,
       color: '#6366f1',
-      description:
-        'Master odd days, leap year rules, century codes, date & modulo solvers, Mod 7 & 4 playground, and 25+ exam-style practice questions.',
-      features: ['Lecture Notes', 'Date & Modulo Solver', 'Practice Test & Mistakes', 'Mod 7 & 4 Lab']
+      description: 'Odd days, leap year rules, century codes, date & modulo solvers, Mod 7 & 4 lab, and 25+ practice questions.',
+      features: ['Lecture Notes', 'Date & Modulo Solver', 'Practice Test', 'Mod 7 & 4 Lab']
     },
     {
       id: 'clocks',
       title: 'Clocks',
+      category: 'Quantitative',
       tag: 'Quantitative Aptitude • Animated',
       icon: Clock,
       color: '#0ea5e9',
-      description:
-        'Interactive animated SVG clocks for hand speeds, angle & reflex angle formulas, mirror images, 0°/90°/180° positions, striking intervals, and faulty clocks.',
-      features: ['Animated Lecture', 'Angle & Mirror Solver', 'Practice Test (20 Qs)', 'Faulty & Striking Lab']
+      description: 'Animated SVG clocks for hand speeds, angle & reflex formulas, mirror images, 0°/90°/180° positions, and faulty clocks.',
+      features: ['Animated Lecture', 'Angle & Mirror Solver', '20 Questions', 'Faulty Clock Lab']
     },
     {
       id: 'directions',
       title: 'Direction Sense',
+      category: 'Logical Reasoning',
       tag: 'Quantitative Aptitude • Interactive',
       icon: Compass,
       color: '#10b981',
-      description:
-        'Interactive 8-direction compass, 2D path tracer with Pythagoras, morning/evening shadow simulator, dial rotations, and 20 exam questions.',
-      features: ['Interactive Compass', '2D Path Tracer Lab', 'Sun & Shadow Rule', 'Practice Test (20 Qs)']
+      description: 'Interactive 8-direction compass, 2D path tracer with Pythagoras, morning/evening shadow simulator, and 20 questions.',
+      features: ['Interactive Compass', '2D Path Tracer Lab', 'Sun & Shadow Rule', '20 Questions']
     },
     {
       id: 'blood-relations',
       title: 'Blood Relations',
+      category: 'Logical Reasoning',
       tag: 'Quantitative Aptitude • Family Trees',
       icon: Users,
       color: '#ec4899',
-      description:
-        'Animated Square (Male) & Circle (Female) family trees with married bonds, sibling levels, generation ladders, custom tree builder, and 20 exam questions.',
-      features: ['□/○ Tree Notation', 'Family Tree Builder', 'Pointing Decoder', 'Practice Test (20 Qs)']
+      description: 'Animated Square (Male) & Circle (Female) family trees with married bonds, sibling levels, and custom tree builder.',
+      features: ['□/○ Tree Notation', 'Family Tree Builder', 'Pointing Decoder', '20 Questions']
     },
     {
       id: 'interest',
       title: 'Simple & Compound Interest',
+      category: 'Quantitative',
       tag: 'Session 09 • Quantitative Aptitude',
       icon: TrendingUp,
       color: '#f59e0b',
-      description:
-        'Animated SI vs CI growth charts, annual/half-yearly/quarterly compounding, 2-year & 3-year difference shortcuts, and 27 exam questions.',
-      features: ['Growth Charts', 'SI vs CI Calculator', 'Difference Shortcuts', 'Practice Test (27 Qs)']
+      description: 'Animated SI vs CI growth charts, annual/half-yearly/quarterly compounding, and 2-year/3-year difference shortcuts.',
+      features: ['Growth Charts', 'SI vs CI Calculator', 'Difference Shortcuts', '27 Questions']
     },
     {
       id: 'odd-man-out',
       title: 'Odd Man Out',
+      category: 'Puzzles & Non-Verbal',
       tag: 'Session 05 • Classification',
       icon: Sparkles,
       color: '#f43f5e',
@@ -100,6 +132,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
     {
       id: 'profit-loss',
       title: 'Profit, Loss & Discount',
+      category: 'Quantitative',
       tag: 'Session 06 • Commercial Math',
       icon: BadgePercent,
       color: '#10b981',
@@ -109,6 +142,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
     {
       id: 'equations-ages',
       title: 'Simple Equations & Ages',
+      category: 'Quantitative',
       tag: 'Session 01 • Algebra & Ages',
       icon: Scale,
       color: '#6366f1',
@@ -118,6 +152,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
     {
       id: 'ratio-proportion',
       title: 'Ratio, Proportion & Variation',
+      category: 'Quantitative',
       tag: 'Session 03 • Proportions',
       icon: Divide,
       color: '#0ea5e9',
@@ -127,6 +162,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
     {
       id: 'percentages',
       title: 'Percentages',
+      category: 'Quantitative',
       tag: 'Session 04 • Core Arithmetic',
       icon: Percent,
       color: '#8b5cf6',
@@ -136,6 +172,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
     {
       id: 'coding-decoding',
       title: 'Coding & Decoding',
+      category: 'Logical Reasoning',
       tag: 'Session 05 • Logical Reasoning',
       icon: Binary,
       color: '#f59e0b',
@@ -144,14 +181,28 @@ export default function OthersSection({ onSwitchToDevOps }) {
     }
   ];
 
-  const activeTopicObj = topics.find((t) => t.id === selectedTopic);
+  const extendedTopics = EXTENDED_APTITUDE_CATALOG.map((item) => ({
+    ...item,
+    icon: BookOpen
+  }));
 
-  // If a topic (Calendars or Clocks) is open, render it with a breadcrumb back to Aptitude Topics
+  const topics = [...coreTopics, ...extendedTopics];
+  const categories = ['All', 'Quantitative', 'Logical Reasoning', 'Verbal & Critical', 'Geometry & Higher Math', 'Puzzles & Non-Verbal'];
+
+  const filteredTopics = topics.filter((t) => {
+    const matchCat = selectedCategory === 'All' || t.category === selectedCategory;
+    const q = searchQuery.trim().toLowerCase();
+    const matchSearch = !q || t.title.toLowerCase().includes(q) || t.description.toLowerCase().includes(q) || t.tag.toLowerCase().includes(q);
+    return matchCat && matchSearch;
+  });
+
+  const activeTopicObj = topics.find((t) => t.id === selectedTopic);
+  const extMatch = EXTENDED_APTITUDE_CATALOG.find((t) => t.id === selectedTopic);
+
   if (selectedTopic && activeTopicObj) {
     const ActiveIcon = activeTopicObj.icon;
     return (
       <div style={{ paddingBottom: '60px' }}>
-        {/* Breadcrumb & Back Bar */}
         <div
           style={{
             display: 'flex',
@@ -183,7 +234,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
               }}
             >
               <ArrowLeft size={15} />
-              <span>Aptitude</span>
+              <span>Aptitude ({topics.length} Topics)</span>
             </button>
             <ChevronRight size={14} color="var(--text-dim)" />
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--text-main)', fontWeight: 800 }}>
@@ -218,6 +269,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
         {selectedTopic === 'directions' && <DirectionsModule />}
         {selectedTopic === 'blood-relations' && <BloodRelationsModule />}
         {selectedTopic === 'interest' && <InterestModule />}
+
         {EXTRA_APTITUDE_TOPICS[selectedTopic] && (() => {
           const cfg = EXTRA_APTITUDE_TOPICS[selectedTopic];
           const visMap = {
@@ -241,13 +293,26 @@ export default function OthersSection({ onSwitchToDevOps }) {
             />
           );
         })()}
+
+        {extMatch && (
+          <AptitudeTopicModule
+            title={extMatch.title}
+            subtitle={extMatch.description}
+            badgeText={extMatch.badgeText}
+            accentGradient={extMatch.accentGradient}
+            icon={activeTopicObj.icon}
+            lectureSections={extMatch.lectureSections}
+            visualizer={extMatch.visualizerKey ? EXT_VISUALIZERS[extMatch.visualizerKey] : null}
+            questions={extMatch.questions}
+          />
+        )}
       </div>
     );
   }
 
   return (
     <div style={{ paddingBottom: '60px' }}>
-      {/* Hero Banner for Aptitude */}
+      {/* Hero Banner */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -326,62 +391,39 @@ export default function OthersSection({ onSwitchToDevOps }) {
           </span>
         </div>
 
-        <h1
-          style={{
-            fontSize: 'clamp(26px, 4vw, 36px)',
-            fontWeight: 900,
-            letterSpacing: '-0.02em',
-            marginBottom: '10px'
-          }}
-        >
+        <h1 style={{ fontSize: 'clamp(26px, 4vw, 36px)', fontWeight: 900, letterSpacing: '-0.02em', marginBottom: '10px' }}>
           Aptitude{' '}
-          <span
-            style={{
-              background: 'linear-gradient(135deg, #a78bfa 0%, #38bdf8 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent'
-            }}
-          >
+          <span style={{ background: 'linear-gradient(135deg, #a78bfa 0%, #38bdf8 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
             Topics &amp; Practice
           </span>
         </h1>
 
-        <p
-          style={{
-            fontSize: '15px',
-            color: 'var(--text-muted)',
-            maxWidth: '750px',
-            lineHeight: 1.6,
-            marginBottom: '20px'
-          }}
-        >
-          Select a topic below to access lecture notes, interactive solvers, modulo labs, and timed practice tests.
+        <p style={{ fontSize: '15px', color: 'var(--text-muted)', maxWidth: '750px', lineHeight: 1.6, marginBottom: '20px' }}>
+          Explore all {topics.length} Quantitative Aptitude, Logical Reasoning, Verbal, Geometry, and Puzzle topics with animated visualizers and practice tests.
         </p>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center' }}>
-          <button
-            onClick={onSwitchToDevOps}
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '8px',
-              background: 'var(--bg-surface)',
-              border: '1px solid var(--border-medium)',
-              color: 'var(--text-main)',
-              padding: '9px 18px',
-              borderRadius: 'var(--radius-full)',
-              fontSize: '13px',
-              fontWeight: 700,
-              cursor: 'pointer'
-            }}
-          >
-            <span>Switch back to DevOps</span>
-            <ArrowRight size={14} />
-          </button>
-        </div>
+        <button
+          onClick={onSwitchToDevOps}
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '8px',
+            background: 'var(--bg-surface)',
+            border: '1px solid var(--border-medium)',
+            color: 'var(--text-main)',
+            padding: '9px 18px',
+            borderRadius: 'var(--radius-full)',
+            fontSize: '13px',
+            fontWeight: 700,
+            cursor: 'pointer'
+          }}
+        >
+          <span>Switch back to DevOps</span>
+          <ArrowRight size={14} />
+        </button>
       </motion.div>
 
-      {/* Topics Section */}
+      {/* Search & Category Filter */}
       <div
         style={{
           background: 'var(--bg-card)',
@@ -391,35 +433,57 @@ export default function OthersSection({ onSwitchToDevOps }) {
           boxShadow: 'var(--shadow-sm)'
         }}
       >
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            flexWrap: 'wrap',
-            gap: '12px',
-            marginBottom: '20px',
-            paddingBottom: '14px',
-            borderBottom: '1px solid var(--border-subtle)'
-          }}
-        >
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px', marginBottom: '16px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <BookOpen size={18} color="#8b5cf6" />
-            <h2 style={{ fontSize: '18px', fontWeight: 800, margin: 0 }}>Aptitude Topics</h2>
+            <h2 style={{ fontSize: '18px', fontWeight: 800, margin: 0 }}>Aptitude Topics ({filteredTopics.length})</h2>
           </div>
-          <span style={{ fontSize: '12px', color: 'var(--text-dim)', fontWeight: 600 }}>
-            Click a topic to launch
-          </span>
+
+          <div style={{ position: 'relative', minWidth: '240px', flex: '0 1 320px' }}>
+            <Search size={15} style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-dim)' }} />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search topics (e.g. Venn, Clocks, Cubes)..."
+              style={{
+                width: '100%',
+                padding: '8px 12px 8px 34px',
+                borderRadius: 'var(--radius-full)',
+                border: '1px solid var(--border-medium)',
+                background: 'var(--bg-surface)',
+                color: 'var(--text-main)',
+                fontSize: '13px',
+                outline: 'none'
+              }}
+            />
+          </div>
         </div>
 
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-            gap: '18px'
-          }}
-        >
-          {topics.map((topic) => {
+        {/* Category Pills */}
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '20px', paddingBottom: '14px', borderBottom: '1px solid var(--border-subtle)' }}>
+          {categories.map((cat) => (
+            <button
+              key={cat}
+              onClick={() => setSelectedCategory(cat)}
+              style={{
+                padding: '6px 14px',
+                borderRadius: 'var(--radius-full)',
+                border: selectedCategory === cat ? '1.5px solid #8b5cf6' : '1px solid var(--border-medium)',
+                background: selectedCategory === cat ? 'rgba(139, 92, 246, 0.2)' : 'var(--bg-surface)',
+                color: selectedCategory === cat ? 'var(--text-main)' : 'var(--text-muted)',
+                fontSize: '12.5px',
+                fontWeight: 700,
+                cursor: 'pointer'
+              }}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '18px' }}>
+          {filteredTopics.map((topic) => {
             const TopicIcon = topic.icon;
             return (
               <motion.div
@@ -428,26 +492,25 @@ export default function OthersSection({ onSwitchToDevOps }) {
                 onClick={() => setSelectedTopic(topic.id)}
                 style={{
                   background: 'var(--bg-surface-elevated)',
-                  border: '1.5px solid rgba(99, 102, 241, 0.35)',
+                  border: `1.5px solid ${topic.color}45`,
                   borderRadius: 'var(--radius-md)',
-                  padding: '22px',
+                  padding: '20px',
                   cursor: 'pointer',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',
-                  gap: '16px',
+                  gap: '14px',
                   boxShadow: 'var(--shadow-sm)'
                 }}
               >
                 <div>
-                  {/* Icon followed by topic name */}
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px', gap: '12px' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px', gap: '10px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                       <div
                         style={{
-                          width: '42px',
-                          height: '42px',
-                          borderRadius: '11px',
+                          width: '38px',
+                          height: '38px',
+                          borderRadius: '10px',
                           background: `${topic.color}22`,
                           border: `1px solid ${topic.color}50`,
                           display: 'flex',
@@ -457,29 +520,28 @@ export default function OthersSection({ onSwitchToDevOps }) {
                           flexShrink: 0
                         }}
                       >
-                        <TopicIcon size={22} />
+                        <TopicIcon size={20} />
                       </div>
-                      <h3 style={{ fontSize: '19px', fontWeight: 800, margin: 0 }}>
-                        {topic.title}
-                      </h3>
+                      <h3 style={{ fontSize: '17px', fontWeight: 800, margin: 0 }}>{topic.title}</h3>
                     </div>
-
-                    <span
-                      style={{
-                        fontSize: '11px',
-                        fontWeight: 700,
-                        padding: '3px 10px',
-                        borderRadius: 'var(--radius-full)',
-                        background: 'rgba(99, 102, 241, 0.15)',
-                        color: '#818cf8',
-                        whiteSpace: 'nowrap'
-                      }}
-                    >
-                      {topic.tag}
-                    </span>
                   </div>
 
-                  <p style={{ fontSize: '13.5px', color: 'var(--text-muted)', lineHeight: 1.55, marginBottom: '14px' }}>
+                  <span
+                    style={{
+                      display: 'inline-block',
+                      fontSize: '10.5px',
+                      fontWeight: 700,
+                      padding: '2px 9px',
+                      borderRadius: 'var(--radius-full)',
+                      background: `${topic.color}18`,
+                      color: topic.color,
+                      marginBottom: '10px'
+                    }}
+                  >
+                    {topic.tag}
+                  </span>
+
+                  <p style={{ fontSize: '13px', color: 'var(--text-muted)', lineHeight: 1.5, marginBottom: '12px' }}>
                     {topic.description}
                   </p>
 
@@ -490,7 +552,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
                         style={{
                           fontSize: '11px',
                           fontWeight: 600,
-                          padding: '3px 9px',
+                          padding: '2px 8px',
                           borderRadius: '6px',
                           background: 'var(--bg-card)',
                           border: '1px solid var(--border-medium)',
@@ -505,18 +567,18 @@ export default function OthersSection({ onSwitchToDevOps }) {
 
                 <div
                   style={{
-                    paddingTop: '12px',
+                    paddingTop: '10px',
                     borderTop: '1px dashed var(--border-subtle)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-between',
-                    fontSize: '13px',
+                    fontSize: '12.5px',
                     fontWeight: 700,
-                    color: '#818cf8'
+                    color: topic.color
                   }}
                 >
                   <span>Open {topic.title}</span>
-                  <ArrowRight size={15} />
+                  <ArrowRight size={14} />
                 </div>
               </motion.div>
             );

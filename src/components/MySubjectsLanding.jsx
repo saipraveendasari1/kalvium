@@ -63,8 +63,8 @@ export default function MySubjectsLanding({
           iconColor: '#8b5cf6',
           iconBg: 'rgba(139, 92, 246, 0.12)',
           description:
-            '11 interactive Quantitative Aptitude & Logical Reasoning topics with animated visuals, live solvers, and practice tests.',
-          tag: '11 Topics Active',
+            '46 interactive Quantitative Aptitude, Logical Reasoning, Verbal, Geometry, and Puzzle topics with animated visualizers and practice tests.',
+          tag: '46 Topics Active',
           isDevOps: false,
           isOthers: true,
           badge: 'Topics Available'
