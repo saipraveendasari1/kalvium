@@ -186,15 +186,32 @@ export default function OthersSection({ onSwitchToDevOps }) {
     icon: BookOpen
   }));
 
-  const topics = [...coreTopics, ...extendedTopics];
-  const categories = ['All', 'Quantitative', 'Logical Reasoning', 'Verbal & Critical', 'Geometry & Higher Math', 'Puzzles & Non-Verbal'];
+  const mapMainGroup = (cat) => {
+    if (cat === 'Quantitative' || cat === 'Geometry & Higher Math') return 'Quantitative Aptitude';
+    if (cat === 'Verbal & Critical') return 'Verbal & Critical Reasoning';
+    return 'Logical Reasoning';
+  };
+
+  const topics = [...coreTopics, ...extendedTopics].map((t) => ({
+    ...t,
+    mainGroup: mapMainGroup(t.category)
+  }));
+
+  const categories = ['All', 'Quantitative Aptitude', 'Logical Reasoning', 'Verbal & Critical Reasoning'];
 
   const filteredTopics = topics.filter((t) => {
-    const matchCat = selectedCategory === 'All' || t.category === selectedCategory;
+    const matchCat = selectedCategory === 'All' || t.mainGroup === selectedCategory;
     const q = searchQuery.trim().toLowerCase();
     const matchSearch = !q || t.title.toLowerCase().includes(q) || t.description.toLowerCase().includes(q) || t.tag.toLowerCase().includes(q);
     return matchCat && matchSearch;
   });
+
+  const sectionsToRender = ['Quantitative Aptitude', 'Logical Reasoning', 'Verbal & Critical Reasoning']
+    .map((groupName) => ({
+      groupName,
+      items: filteredTopics.filter((t) => t.mainGroup === groupName)
+    }))
+    .filter((sec) => sec.items.length > 0);
 
   const activeTopicObj = topics.find((t) => t.id === selectedTopic);
   const extMatch = EXTENDED_APTITUDE_CATALOG.find((t) => t.id === selectedTopic);
@@ -482,107 +499,140 @@ export default function OthersSection({ onSwitchToDevOps }) {
           ))}
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '18px' }}>
-          {filteredTopics.map((topic) => {
-            const TopicIcon = topic.icon;
-            return (
-              <motion.div
-                key={topic.id}
-                whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                onClick={() => setSelectedTopic(topic.id)}
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
+          {sectionsToRender.map((sec) => (
+            <div key={sec.groupName}>
+              <div
                 style={{
-                  background: 'var(--bg-surface-elevated)',
-                  border: `1.5px solid ${topic.color}45`,
-                  borderRadius: 'var(--radius-md)',
-                  padding: '20px',
-                  cursor: 'pointer',
                   display: 'flex',
-                  flexDirection: 'column',
+                  alignItems: 'center',
                   justifyContent: 'space-between',
-                  gap: '14px',
-                  boxShadow: 'var(--shadow-sm)'
+                  marginBottom: '16px',
+                  paddingBottom: '10px',
+                  borderBottom: '1px dashed var(--border-medium)'
                 }}
               >
-                <div>
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px', gap: '10px' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                      <div
-                        style={{
-                          width: '38px',
-                          height: '38px',
-                          borderRadius: '10px',
-                          background: `${topic.color}22`,
-                          border: `1px solid ${topic.color}50`,
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          color: topic.color,
-                          flexShrink: 0
-                        }}
-                      >
-                        <TopicIcon size={20} />
-                      </div>
-                      <h3 style={{ fontSize: '17px', fontWeight: 800, margin: 0 }}>{topic.title}</h3>
-                    </div>
-                  </div>
-
-                  <span
-                    style={{
-                      display: 'inline-block',
-                      fontSize: '10.5px',
-                      fontWeight: 700,
-                      padding: '2px 9px',
-                      borderRadius: 'var(--radius-full)',
-                      background: `${topic.color}18`,
-                      color: topic.color,
-                      marginBottom: '10px'
-                    }}
-                  >
-                    {topic.tag}
-                  </span>
-
-                  <p style={{ fontSize: '13px', color: 'var(--text-muted)', lineHeight: 1.5, marginBottom: '12px' }}>
-                    {topic.description}
-                  </p>
-
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
-                    {topic.features.map((feat) => (
-                      <span
-                        key={feat}
-                        style={{
-                          fontSize: '11px',
-                          fontWeight: 600,
-                          padding: '2px 8px',
-                          borderRadius: '6px',
-                          background: 'var(--bg-card)',
-                          border: '1px solid var(--border-medium)',
-                          color: 'var(--text-main)'
-                        }}
-                      >
-                        {feat}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                <div
+                <h3 style={{ fontSize: '16px', fontWeight: 800, margin: 0, color: 'var(--text-main)' }}>
+                  {sec.groupName}
+                </h3>
+                <span
                   style={{
-                    paddingTop: '10px',
-                    borderTop: '1px dashed var(--border-subtle)',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    fontSize: '12.5px',
+                    fontSize: '12px',
                     fontWeight: 700,
-                    color: topic.color
+                    padding: '3px 10px',
+                    borderRadius: 'var(--radius-full)',
+                    background: 'rgba(139, 92, 246, 0.14)',
+                    color: '#a78bfa'
                   }}
                 >
-                  <span>Open {topic.title}</span>
-                  <ArrowRight size={14} />
-                </div>
-              </motion.div>
-            );
-          })}
+                  {sec.items.length} Topics
+                </span>
+              </div>
+
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '18px' }}>
+                {sec.items.map((topic) => {
+                  const TopicIcon = topic.icon;
+                  return (
+                    <motion.div
+                      key={topic.id}
+                      whileHover={{ y: -4, transition: { duration: 0.2 } }}
+                      onClick={() => setSelectedTopic(topic.id)}
+                      style={{
+                        background: 'var(--bg-surface-elevated)',
+                        border: `1.5px solid ${topic.color}45`,
+                        borderRadius: 'var(--radius-md)',
+                        padding: '20px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        justifyContent: 'space-between',
+                        gap: '14px',
+                        boxShadow: 'var(--shadow-sm)'
+                      }}
+                    >
+                      <div>
+                        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px', gap: '10px' }}>
+                          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                            <div
+                              style={{
+                                width: '38px',
+                                height: '38px',
+                                borderRadius: '10px',
+                                background: `${topic.color}22`,
+                                border: `1px solid ${topic.color}50`,
+                                display: 'flex',
+                                alignItems: 'center',
+                                justifyContent: 'center',
+                                color: topic.color,
+                                flexShrink: 0
+                              }}
+                            >
+                              <TopicIcon size={20} />
+                            </div>
+                            <h3 style={{ fontSize: '17px', fontWeight: 800, margin: 0 }}>{topic.title}</h3>
+                          </div>
+                        </div>
+
+                        <span
+                          style={{
+                            display: 'inline-block',
+                            fontSize: '10.5px',
+                            fontWeight: 700,
+                            padding: '2px 9px',
+                            borderRadius: 'var(--radius-full)',
+                            background: `${topic.color}18`,
+                            color: topic.color,
+                            marginBottom: '10px'
+                          }}
+                        >
+                          {topic.tag}
+                        </span>
+
+                        <p style={{ fontSize: '13px', color: 'var(--text-muted)', lineHeight: 1.5, marginBottom: '12px' }}>
+                          {topic.description}
+                        </p>
+
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                          {topic.features.map((feat) => (
+                            <span
+                              key={feat}
+                              style={{
+                                fontSize: '11px',
+                                fontWeight: 600,
+                                padding: '2px 8px',
+                                borderRadius: '6px',
+                                background: 'var(--bg-card)',
+                                border: '1px solid var(--border-medium)',
+                                color: 'var(--text-main)'
+                              }}
+                            >
+                              {feat}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+
+                      <div
+                        style={{
+                          paddingTop: '10px',
+                          borderTop: '1px dashed var(--border-subtle)',
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'space-between',
+                          fontSize: '12.5px',
+                          fontWeight: 700,
+                          color: topic.color
+                        }}
+                      >
+                        <span>Open {topic.title}</span>
+                        <ArrowRight size={14} />
+                      </div>
+                    </motion.div>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </div>

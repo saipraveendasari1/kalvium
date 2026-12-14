@@ -3,6 +3,7 @@ import confetti from 'canvas-confetti';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   BookOpen,
+  Compass,
   Sparkles,
   CheckSquare,
   CheckCircle2,
@@ -21,11 +22,12 @@ export default function AptitudeTopicModule({
   badgeText,
   accentGradient = 'linear-gradient(135deg, #6366f1, #8b5cf6)',
   icon: Icon,
+  introduction = null,
   lectureSections = [],
   visualizer: VisualizerComponent = null,
   questions = []
 }) {
-  const [activeTab, setActiveTab] = useState('lecture'); // 'lecture' | 'lab' | 'tests'
+  const [activeTab, setActiveTab] = useState('intro'); // 'intro' | 'lecture' | 'lab' | 'tests'
   const [activeSection, setActiveSection] = useState(lectureSections[0]?.id || 's1');
 
   // Test state
@@ -70,6 +72,11 @@ export default function AptitudeTopicModule({
         </div>
 
         <nav className="nav-links">
+          <button className={`nav-tab-btn ${activeTab === 'intro' ? 'active' : ''}`} onClick={() => setActiveTab('intro')}>
+            <Compass size={18} />
+            <span>Concept Introduction</span>
+          </button>
+
           <button className={`nav-tab-btn ${activeTab === 'lecture' ? 'active' : ''}`} onClick={() => setActiveTab('lecture')}>
             <BookOpen size={18} />
             <span>Lecture &amp; Shortcuts</span>
@@ -88,6 +95,62 @@ export default function AptitudeTopicModule({
           </button>
         </nav>
       </header>
+
+      {/* CONCEPT INTRODUCTION TAB */}
+      {activeTab === 'intro' && (
+        <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+          <div className="glass-card" style={{ background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.12), rgba(16, 185, 129, 0.08))' }}>
+            <div className="badge badge-indigo" style={{ marginBottom: '10px' }}>Concept Introduction</div>
+            <h2 style={{ fontSize: '1.55rem', fontWeight: 800, marginBottom: '10px' }}>What is {title}?</h2>
+            <p style={{ fontSize: '0.96rem', color: 'var(--text-main)', lineHeight: 1.7, maxWidth: '820px' }}>
+              {introduction?.overview || `${title} is a core placement & competitive exam topic. ${subtitle}. Mastering the underlying pattern and shortcut formulas allows you to solve questions accurately in under 30 seconds.`}
+            </p>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px' }}>
+            <div className="glass-card" style={{ marginBottom: 0 }}>
+              <span className="badge badge-green">Step 1 • Identify</span>
+              <h4 style={{ fontWeight: 800, margin: '10px 0 6px' }}>Spot the Question Type</h4>
+              <p style={{ fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
+                Read the given values and identify which formula or visual rule from {title} applies before calculating.
+              </p>
+            </div>
+            <div className="glass-card" style={{ marginBottom: 0 }}>
+              <span className="badge badge-amber">Step 2 • Visualize</span>
+              <h4 style={{ fontWeight: 800, margin: '10px 0 6px' }}>Use Shortcuts &amp; Labs</h4>
+              <p style={{ fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
+                {VisualizerComponent
+                  ? 'Use the Interactive Lab tab to see how changing inputs affects the result in real time.'
+                  : 'Break the problem into small, structured steps using the Lecture & Shortcuts tab.'}
+              </p>
+            </div>
+            <div className="glass-card" style={{ marginBottom: 0 }}>
+              <span className="badge badge-indigo">Step 3 • Practice</span>
+              <h4 style={{ fontWeight: 800, margin: '10px 0 6px' }}>Test Yourself ({questions.length} Qs)</h4>
+              <p style={{ fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
+                Practice all {questions.length} exam-style questions with instant feedback and step-by-step explanations.
+              </p>
+            </div>
+          </div>
+
+          <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+            <button className="btn-primary" onClick={() => setActiveTab('lecture')}>
+              <span>Go to Lecture &amp; Shortcuts</span>
+              <ChevronRight size={17} />
+            </button>
+            {VisualizerComponent && (
+              <button className="btn-secondary" onClick={() => setActiveTab('lab')}>
+                <Sparkles size={16} />
+                <span>Open Interactive Lab</span>
+              </button>
+            )}
+            <button className="btn-secondary" onClick={() => setActiveTab('tests')}>
+              <CheckSquare size={16} />
+              <span>Start Practice Test</span>
+            </button>
+          </div>
+        </motion.div>
+      )}
 
       {/* LECTURE TAB */}
       {activeTab === 'lecture' && (

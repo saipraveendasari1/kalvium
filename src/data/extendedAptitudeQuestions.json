@@ -1089,7 +1089,8 @@
         "The one who faces T is second to the right of E. 19.Who among the following faces P? a) B",
         "E",
         "D",
-        "A e) C"
+        "A",
+        "C"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -1232,7 +1233,8 @@
         "P",
         "S",
         "V",
-        "T e) W"
+        "T",
+        "W"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -1245,7 +1247,8 @@
         "Two",
         "Four",
         "Three",
-        "One e) More than four"
+        "One",
+        "More than four"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -1258,7 +1261,8 @@
         "Two",
         "Four",
         "Three",
-        "One e) More than four"
+        "One",
+        "More than four"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3430,7 +3434,8 @@
         "44%",
         "56%",
         "62%",
-        "58% e) 52%"
+        "58%",
+        "52%"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3443,7 +3448,8 @@
         "58,110",
         "57,710",
         "55,650",
-        "54,670 e) None of these"
+        "54,670",
+        "None of these"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3456,7 +3462,8 @@
         "12.86%",
         "16.81%",
         "18.46%",
-        "14.86% e) 22.48%"
+        "14.86%",
+        "22.48%"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3469,7 +3476,8 @@
         "8 : 5",
         "8 : 7",
         "7 : 8",
-        "5 : 8 e) None of these"
+        "5 : 8",
+        "None of these"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3482,7 +3490,8 @@
         "175",
         "150",
         "140",
-        "125 e) 225"
+        "125",
+        "225"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3495,7 +3504,8 @@
         "10 : 17",
         "9 : 5",
         "5 : 13",
-        "13 : 10 e) 6 : 7"
+        "13 : 10",
+        "6 : 7"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3508,7 +3518,8 @@
         "25/3%",
         "100/3%",
         "100/6%",
-        "50/3% e) 25/6%"
+        "50/3%",
+        "25/6%"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3521,7 +3532,8 @@
         "400",
         "600",
         "700",
-        "500 e) 550"
+        "500",
+        "550"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3534,7 +3546,8 @@
         "Q",
         "S",
         "T",
-        "Cannot be determined e) None of these"
+        "Cannot be determined",
+        "None of these"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3547,7 +3560,8 @@
         "6,600",
         "6,400",
         "6,250",
-        "6,845 e) None of these"
+        "6,845",
+        "None of these"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3573,7 +3587,8 @@
         "2,750",
         "2,800",
         "2,850",
-        "2,750 e) 2,950"
+        "2,750",
+        "2,950"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3586,7 +3601,8 @@
         "7 : 5",
         "5 : 7",
         "9 : 11",
-        "11 : 9 e) 13 : 11"
+        "11 : 9",
+        "13 : 11"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3599,7 +3615,8 @@
         "Rs. 19,450",
         "Rs. 21,200",
         "Rs. 22,950",
-        "Rs. 26,150 E. Rs. 27,900"
+        "Rs. 26,150",
+        "Rs. 27,900"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3612,7 +3629,8 @@
         "15",
         "24",
         "54",
-        "48 E. 58"
+        "48",
+        "58"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3625,7 +3643,8 @@
         "Rs. 36",
         "Rs. 37.5",
         "Rs. 42",
-        "Rs. 44.25 E. Rs. 49"
+        "Rs. 44.25",
+        "Rs. 49"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3638,7 +3657,8 @@
         "Rs. 187.5",
         "Rs. 191.5",
         "Rs. 175",
-        "Rs. 180 E. Rs. 195"
+        "Rs. 180",
+        "Rs. 195"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3651,7 +3671,8 @@
         "5%",
         "33.2%",
         "20%",
-        "25% E. 16.66%"
+        "25%",
+        "16.66%"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -3664,7 +3685,8 @@
         "c",
         "b",
         "a",
-        "d 5.a 6.b 7.d 8.e 9.c 10.b 11.a 12.b 13.c 14.d 15.b 16.c 17.c 18.b 19.a 20.a"
+        "d",
+        "a 6.b 7.d 8.e 9.c 10.b 11.a 12.b 13.c 14.d 15.b 16.c 17.c 18.b 19.a 20.a"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4252,7 +4274,8 @@
         "Only I and II or only I and III",
         "Only II and III or only I and III",
         "Only I and II or only II and III",
-        "Only II and III e. All three statements I , II and III"
+        "Only II and III",
+        "All three statements I , II and III"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4278,7 +4301,8 @@
         "Only II and III",
         "Only I and II",
         "All I, II and III",
-        "Only I and III e. none of these"
+        "Only I and III",
+        "none of these"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4291,7 +4315,8 @@
         "5 times the radius III . The circumference of the base is 880 cm. a. Only I and II",
         "Only II and III",
         "Only I and III",
-        "Any two of the three e. Only II and either I or III"
+        "Any two of the three",
+        "Only II and either I or III"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4304,7 +4329,8 @@
         "Any two of three",
         "I and II only",
         "II and III only",
-        "I and III only e. All I,II,III."
+        "I and III only",
+        "All I,II,III."
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4570,7 +4596,8 @@
         "and Reason (R). Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true and R is not the correct explanation of A.",
         "A is true but R is false.",
-        "A is false but R is true. e) Both A and R are false."
+        "A is false but R is true.",
+        "Both A and R are false."
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4583,7 +4610,8 @@
         ": All prime numbers are odd Reason (R) : 2 is a prime number a) Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true and R is not the correct explanation of A.",
         "A is true but R is false.",
-        "A is false but R is true. e) Both A and R are false. Explanation"
+        "A is false but R is true.",
+        "Both A and R are false. Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4596,7 +4624,8 @@
         ": Ice floats on water Reason (R) : Ice is less dense than water a) Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true and R is not the correct explanation of A.",
         "A is true but R is false.",
-        "A is false but R is true. e) Both A and R are false. Explanation"
+        "A is false but R is true.",
+        "Both A and R are false. Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4609,7 +4638,8 @@
         ": Bats can fly in the night. Reason (R) : Bats emit ultrasonics. a) Both A and R are true and R is the correct explanation of A.",
         "Both A and R are true and R is not the correct explanation of A.",
         "A is true but R is false.",
-        "A is false but R is true. e) Both A and R are false."
+        "A is false but R is true.",
+        "Both A and R are false."
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4622,7 +4652,8 @@
         "The company should make a proper study of rival products in the market.",
         "The price of the product should be reduced and quality improved. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4635,7 +4666,8 @@
         "CBI should try to catch the officer red-handed and then take a strict action against him.",
         "CBI should wait for some more complaints about the officer to be sure about the matter. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4648,7 +4680,8 @@
         "Voluntary organisations should collaborate with foreign agencies.",
         "They should explore other sources of financial support. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4661,7 +4694,8 @@
         "These schools should be closed down as these have become unproductive.",
         "The teachers of these schools should immediately be retrenched. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4674,7 +4708,8 @@
         "Children should be punished and penalized if they are found doing so.",
         "Any display of such material should be banned. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4687,7 +4722,8 @@
         "The water supply authority should impose a partial cut in supply to tackle the situation.",
         "The government should appeal to all the residents through mass media for minimal use of water. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4700,7 +4736,8 @@
         "The help of police should be sought to drive them away.",
         "Some space should be provided to them where they can earn their bread without blocking footpaths. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4713,7 +4750,8 @@
         "All the information available to the libraries should be computerised to provide faster services to the users.",
         "Library staff should be trained in computer operations. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4726,7 +4764,8 @@
         "The railways should immediately reduce the fare structure of the upper classes substantially to retain its passengers.",
         "The railways should reduce the capacity of upper classes in all the trains to avoid loss. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4739,7 +4778,8 @@
         "The government machinery should make an all out effort to nab those who are responsible and put them behind bars.",
         "The internet users should be advised to stay away from using internet till the culprits are caught. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4752,7 +4792,8 @@
         "All those students who failed should be asked to drop out of the course.",
         "The faculty teaching the paper should be asked to resign. a) Only I follows b) Only II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4897,7 +4938,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and II follow",
-        "If both II and III follow e) If none of them follow Explanation"
+        "If both II and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4910,7 +4952,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and II follow",
-        "If both I and III follow e) If none of them follow Explanation"
+        "If both I and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4923,7 +4966,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and III follow",
-        "If both II and III follow e) If none of them follow Explanation"
+        "If both II and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4936,7 +4980,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and III follow",
-        "If both II and III follow e) If none of them follow Explanation"
+        "If both II and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4949,7 +4994,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and III follow",
-        "If both II and III follow e) If none of them follow Explanation"
+        "If both II and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4962,7 +5008,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and II follow",
-        "If both II and III follow e) If none of them follow Explanation"
+        "If both II and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4975,7 +5022,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and III follow",
-        "If both II and III follow e) If all of them follow Explanation"
+        "If both II and III follow",
+        "If all of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -4988,7 +5036,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and II follow",
-        "If both II and III follow e) If none of them follow Explanation"
+        "If both II and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5001,7 +5050,8 @@
         "If only I follows",
         "If only II follows",
         "If both I and II follow",
-        "If both II and III follow e) If none of them follow Explanation"
+        "If both II and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5014,7 +5064,8 @@
         "If only I follows",
         "If only III follows",
         "If both I and III follow",
-        "If both II and III follow e) If none of them follow Explanation"
+        "If both II and III follow",
+        "If none of them follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5644,7 +5695,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5657,7 +5709,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5670,7 +5723,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5683,7 +5737,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5696,7 +5751,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5709,7 +5765,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5722,7 +5779,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5735,7 +5793,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5748,7 +5807,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5761,7 +5821,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5774,7 +5835,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5787,7 +5849,8 @@
         "Only assumption I is implicit",
         "Only assumption II is implicit",
         "Either I or II is implicit",
-        "Neither I nor II is implicit e) Both I and II are implicit Explanation"
+        "Neither I nor II is implicit",
+        "Both I and II are implicit Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5800,7 +5863,8 @@
         "None is implicit",
         "Only I and II are implicit",
         "Only II and III are implicit",
-        "All are implicit e) None of these Explanation"
+        "All are implicit",
+        "None of these Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5813,7 +5877,8 @@
         "If only conclusion I follows",
         "If only conclusion II follows",
         "If either I or II follows",
-        "If neither I nor II follows and (E) If both I and II follow."
+        "If neither I nor II follows and",
+        "If both I and II follow."
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5826,7 +5891,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5839,7 +5905,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5852,7 +5919,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5865,7 +5933,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5878,7 +5947,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5891,7 +5961,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5904,7 +5975,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5917,7 +5989,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5930,7 +6003,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5943,7 +6017,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5956,7 +6031,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5969,7 +6045,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5982,7 +6059,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -5995,7 +6073,8 @@
         "Only conclusion I follows",
         "Only conclusion II follows",
         "Either I or II follows",
-        "Neither I nor II follows e) Both I and II follow Explanation"
+        "Neither I nor II follows",
+        "Both I and II follow Explanation"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6390,7 +6469,8 @@
         "A",
         "𝐵",
         "C",
-        "D e. E"
+        "D",
+        "E"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6403,7 +6483,8 @@
         "A",
         "𝐵",
         "C",
-        "D e. E"
+        "D",
+        "E"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6416,7 +6497,8 @@
         "A",
         "𝐵",
         "C",
-        "D e. E"
+        "D",
+        "E"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6429,7 +6511,8 @@
         "A",
         "𝐵",
         "C",
-        "D e. E"
+        "D",
+        "E"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6442,7 +6525,8 @@
         "A",
         "𝐵",
         "C",
-        "D e. E"
+        "D",
+        "E"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6455,7 +6539,8 @@
         "A",
         "𝐵",
         "C",
-        "D e. E"
+        "D",
+        "E"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6468,7 +6553,8 @@
         "A",
         "𝐵",
         "C",
-        "D e. E"
+        "D",
+        "E"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6481,7 +6567,8 @@
         "A",
         "𝐵",
         "C",
-        "D e. E"
+        "D",
+        "E"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6795,7 +6882,8 @@
         "100",
         "90",
         "120",
-        "00 E) None of these"
+        "00",
+        "None of these"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6925,7 +7013,8 @@
         "Public",
         "18",
         "Players",
-        "54 E) Try"
+        "54",
+        "Try"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6938,7 +7027,8 @@
         "Public",
         "18",
         "Players",
-        "54 E) Try"
+        "54",
+        "Try"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6951,7 +7041,8 @@
         "98",
         "89",
         "West",
-        "34 E) Smash"
+        "34",
+        "Smash"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6964,7 +7055,8 @@
         "Fifth from the right end",
         "Second from the right end",
         "Fifth from the left end",
-        "Second from the left end e) None of these"
+        "Second from the left end",
+        "None of these"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6977,7 +7069,8 @@
         "One",
         "Two",
         "Three",
-        "Four E) More than Five"
+        "Four",
+        "More than Five"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -6990,7 +7083,8 @@
         "West",
         "Smash",
         "Drill",
-        "34 E) No such element"
+        "34",
+        "No such element"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -7003,7 +7097,8 @@
         "Step I",
         "Step II",
         "Step III",
-        "Step IV E) Step V"
+        "Step IV",
+        "Step V"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9809,7 +9904,8 @@
         "Three",
         "Four",
         "Two",
-        "One E. None 7. What is the position of “W” from the left end? A. 15th B. 16th C. 20th D. 14th E. 17th"
+        "One",
+        "None 7. What is the position of “W” from the left end? A. 15th B. 16th C. 20th D. 14th E. 17th"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9822,7 +9918,8 @@
         "One",
         "Two",
         "Three",
-        "Four E. More than four"
+        "Four",
+        "More than four"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9835,7 +9932,8 @@
         "17",
         "13",
         "21",
-        "11 E. None of these"
+        "11",
+        "None of these"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9848,7 +9946,8 @@
         "None",
         "One",
         "Two",
-        "Three E. More than three"
+        "Three",
+        "More than three"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9861,7 +9960,8 @@
         "One",
         "Two",
         "Three",
-        "More than five E. Five"
+        "More than five",
+        "Five"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9874,7 +9974,8 @@
         "5",
         "4",
         "6",
-        "2 E. 7"
+        "2",
+        "7"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9887,7 +9988,8 @@
         "Wasp",
         "Waste",
         "War",
-        "Wrinkle (e) Wrist 3. (a) Science (b) Scrutiny (c) Scripture (d) Scramble (e) Script"
+        "Wrinkle",
+        "Wrist 3. (a) Science (b) Scrutiny (c) Scripture (d) Scramble (e) Script"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9900,7 +10002,8 @@
         "Avdesh",
         "Avadhesh",
         "Awadesh",
-        "Awdhesh (e) Awadhesh 5. (a) Randhir (b) Randesh (c) Rama (d) Raamesh (e) Renmurthi"
+        "Awdhesh",
+        "Awadhesh 5. (a) Randhir (b) Randesh (c) Rama (d) Raamesh (e) Renmurthi"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9926,7 +10029,8 @@
         "Nil",
         "One",
         "Two",
-        "Three (e) More than three"
+        "Three",
+        "More than three"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9952,7 +10056,8 @@
         "2",
         "3",
         "1",
-        "Nill (e) None"
+        "Nill",
+        "None"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
@@ -9965,7 +10070,8 @@
         "2",
         "3",
         "1",
-        "More than three (e) None"
+        "More than three",
+        "None"
       ],
       "answerIndex": 0,
       "explanation": "Solved using the core formulas and shortcuts in the Lecture & Interactive Lab tabs."
