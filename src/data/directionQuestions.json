@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "topic": "Path Tracing",
+    "question": "A vehicle started moving towards East. After moving 20 m, it took a right turn, again after moving 10 m, it took a left turn, and again after moving 10 m, it took a left turn. Which direction is the vehicle moving now?",
+    "options": ["West", "North-West", "North", "East", "South"],
+    "answerIndex": 2,
+    "explanation": "East -> Right turn = South -> Left turn = East -> Left turn = North. So the vehicle is moving North."
+  },
+  {
+    "id": 2,
+    "topic": "Path Tracing",
+    "question": "A car started from point P and moves towards South and stops at point Q. It now takes a right turn followed by a left turn and stops at point R. It finally takes a left turn and stops at point S. If it moves 5 km before taking each turn, towards which direction must the car move from S to reach point Q?",
+    "options": ["North", "East", "South", "West", "North-West"],
+    "answerIndex": 0,
+    "explanation": "P(0,0) -> South 5 to Q(0,-5) -> Right (West) 5 to (-5,-5) -> Left (South) 5 to R(-5,-10) -> Left (East) 5 to S(0,-10). From S(0,-10) to Q(0,-5) is North."
+  },
+  {
+    "id": 3,
+    "topic": "Path Tracing",
+    "question": "Town D is to the West of town M. Town R is to the South of town D. Town K is to the East of town R. Town K is towards which direction of town D?",
+    "options": ["South", "East", "North-East", "South-East", "None of these"],
+    "answerIndex": 3,
+    "explanation": "R is South of D, and K is East of R. Therefore K is South-East of D."
+  },
+  {
+    "id": 4,
+    "topic": "Distance",
+    "question": "Two friends P and Q started walking towards each other from points A and B, which are 200 km apart. On a straight road P traveled 30 km and stopped. Q travelled 70 km, took a left turn for 20 km, then a right turn for 45 km, and then turned back to the main road and reached it. What is the distance (in km) between the friends now?",
+    "options": ["45", "55", "65", "75", "85"],
+    "answerIndex": 1,
+    "explanation": "P moved 30 km from A. Q moved 70 + 45 = 115 km along the main road from B (the 20 km perpendicular detour cancels when returning to the road). Remaining distance = 200 - (30 + 115) = 55 km."
+  },
+  {
+    "id": 5,
+    "topic": "Distance",
+    "question": "A person starts from his house and travels 10 m Southwards, then 12 m rightwards, then 10 m rightwards, and finally 10 m in the Eastern direction. At what horizontal distance is he from his house?",
+    "options": ["2 m", "10 m", "12 m", "Cannot be determined", "None of these"],
+    "answerIndex": 0,
+    "explanation": "(0,0) -> 10m South (0,-10) -> Right (West) 12m (-12,-10) -> Right (North) 10m (-12,0) -> East 10m (-2,0). Horizontal distance from house = |-2| = 2 m."
+  },
+  {
+    "id": 6,
+    "topic": "Distance",
+    "question": "A person started moving towards West and stopped at point P after covering 10 km. He then takes a right turn and stops at point Q after covering 12 km. Finally, he takes a left turn, covers 6 km and stops at point R. What is the distance between the starting point and stopping point?",
+    "options": ["20 km", "40 km", "60 km", "80 km", "None of these"],
+    "answerIndex": 0,
+    "explanation": "West 10 km -> North 12 km -> West 6 km. Total West = 10 + 6 = 16 km, North = 12 km. Distance = √(16² + 12²) = √(256 + 144) = √400 = 20 km."
+  },
+  {
+    "id": 7,
+    "topic": "Distance",
+    "question": "Harry Potter hit a magic ball: it travelled 5 km East, turned left and travelled 20 km, turned right and travelled 11 km, then 5 km Southwards, and further 4 km East. How far is the ball from Harry Potter and in which direction?",
+    "options": ["21 km and North", "25 km and South-west", "12 km and North-east", "32 km and South", "None of these"],
+    "answerIndex": 4,
+    "explanation": "Total East = 5 + 11 + 4 = 20 km. Total North = 20 - 5 = 15 km. Distance = √(20² + 15²) = 25 km North-East. Since 25 km North-East is not listed, the answer is None of these."
+  },
+  {
+    "id": 8,
+    "topic": "Distance",
+    "question": "Aryan starts from point P and walks 50 m East, then 10 m South, then 20 m to his right, and finally 50 m North to reach Q. How far and in which direction is P with respect to Q?",
+    "options": ["50 m and South-west", "30 m and North", "36 m and North", "36 m and North-east", "40 m and South"],
+    "answerIndex": 0,
+    "explanation": "Net East = 50 - 20 = 30 m; Net North = 50 - 10 = 40 m. Distance = √(30² + 40²) = 50 m. Q is North-East of P, so P is South-West of Q."
+  },
+  {
+    "id": 9,
+    "topic": "Shadow",
+    "question": "One morning Uday and Vishal were talking to each other face to face at a crossing. If Vishal's shadow was exactly to the left of Uday, which direction was Uday facing?",
+    "options": ["East", "West", "North", "South", "None of these"],
+    "answerIndex": 2,
+    "explanation": "In the morning, the Sun is in the East, so all shadows fall towards the West. Since the shadow is to Uday's left, West is to Uday's left -> Uday is facing North."
+  },
+  {
+    "id": 10,
+    "topic": "Shadow",
+    "question": "One evening before Sunset, Rekha and Hema were talking to each other face to face. If Hema's shadow was exactly to the right of Hema, which direction was Rekha facing?",
+    "options": ["North", "South", "East", "Data inadequate", "None of these"],
+    "answerIndex": 1,
+    "explanation": "In the evening, the Sun is in the West, so shadows fall towards the East. East is to Hema's right -> Hema faces North. Since Rekha is face-to-face with Hema, Rekha faces South."
+  },
+  {
+    "id": 11,
+    "topic": "Shadow",
+    "question": "One evening Avinashi and Abhinav are talking to each other while sitting at either ends of a see-saw facing each other. Avinashi observed that his shadow is falling to his left. Which direction is Abhinav facing?",
+    "options": ["North", "East", "West", "South", "Cannot be determined"],
+    "answerIndex": 0,
+    "explanation": "Evening -> shadows fall East. Avinashi's shadow is to his left -> East is Avinashi's left -> Avinashi faces South. Facing opposite him, Abhinav faces North."
+  },
+  {
+    "id": 12,
+    "topic": "Rotation",
+    "question": "A clock is so placed that at 9 a.m. the minute hand points towards North-East. Which direction does the hour hand point at 3 p.m.?",
+    "options": ["North-west", "South", "North-east", "South-east", "North"],
+    "answerIndex": 3,
+    "explanation": "At 9 a.m., the minute hand is at 12 (normally North), but points North-East (+45° clockwise). At 3 p.m., the hour hand is at 3 (normally East). Rotating East by +45° clockwise gives South-East."
+  },
+  {
+    "id": 13,
+    "topic": "Rotation",
+    "question": "A compass was damaged, and its needle turned in such a manner that the pointer which was showing East is now showing South. One person went towards West as per the above compass. In which direction did he actually go?",
+    "options": ["North", "South", "East", "West", "Cannot be determined"],
+    "answerIndex": 1,
+    "explanation": "Actual East shows as South (+90° shift), so actual South shows as West. Following the 'West' mark on the damaged compass means walking in actual South."
+  },
+  {
+    "id": 14,
+    "topic": "Rotation",
+    "question": "If South-East becomes North, North-East becomes West and so on, what will West become?",
+    "options": ["North-east", "North-west", "South-east", "South-west", "South"],
+    "answerIndex": 2,
+    "explanation": "South-East -> North is 135° counter-clockwise; North-East -> West is also 135° counter-clockwise. Rotating West by 135° counter-clockwise gives South-East."
+  },
+  {
+    "id": 15,
+    "topic": "Rotation",
+    "question": "If South-East becomes West, North-East becomes South and so on, what will West become?",
+    "options": ["North-east", "North-west", "South-east", "South-west", "South"],
+    "answerIndex": 0,
+    "explanation": "South-East -> West is 135° clockwise; North-East -> South is also 135° clockwise. Rotating West by 135° clockwise gives North-East."
+  },
+  {
+    "id": 16,
+    "topic": "Rotation",
+    "question": "A man is facing West. He turns 45° in the clockwise direction and then another 180° in the same direction and then 270° in the anticlockwise direction. Which direction is he facing now?",
+    "options": ["North-West", "North-East", "South-West", "South-East", "None of the above"],
+    "answerIndex": 2,
+    "explanation": "Net rotation = +45° + 180° - 270° = -45° (45° anticlockwise). Starting from West, 45° anticlockwise is South-West."
+  },
+  {
+    "id": 17,
+    "topic": "Coded Directions",
+    "question": "All persons face South: A # B means A is 1m right of B (West); A π B means A is 1m left of B (East); A $ B means A is 1m North of B; A @ B means A is 1m South of B. If P # L @ M # K, then K is in which direction with respect to P?",
+    "options": ["Southeast", "North", "East", "Northwest", "None of these"],
+    "answerIndex": 4,
+    "explanation": "Facing South: right = West. P is West of L, L is South of M, M is West of K. So K is East and North of P -> North-East (None of these)."
+  },
+  {
+    "id": 18,
+    "topic": "Coded Directions",
+    "question": "Using the same South-facing rules (right = West, left = East): If H @ E # C π D, then D is in which direction with respect to C?",
+    "options": ["North", "East", "South", "Cannot be determined", "None of these"],
+    "answerIndex": 4,
+    "explanation": "C π D means C is to the left (East) of D. Therefore, D is to the West of C -> None of these."
+  },
+  {
+    "id": 19,
+    "topic": "Coded Directions",
+    "question": "Using the same South-facing rules (right = West, left = East): If P $ L π Q @ J, then J is in which direction with respect to P?",
+    "options": ["East", "West", "South", "North", "Cannot be determined"],
+    "answerIndex": 1,
+    "explanation": "P is 1m North of L; L is 1m East of Q; Q is 1m South of J. Thus J is 1m West of P."
+  },
+  {
+    "id": 20,
+    "topic": "Miscellaneous",
+    "question": "A monkey climbs 30 feet at the beginning of each hour and rests for a while when he slips back 20 feet before starting again at the next hour. If he begins his ascent at 8:00 am, at what time will he first touch a flag at 120 feet from the ground?",
+    "options": ["4:00 pm", "5:00 pm", "6:00 pm", "None of these", "Cannot be determined"],
+    "answerIndex": 1,
+    "explanation": "Net climb per hour = 30 - 20 = 10 ft. In 9 hours (by 5:00 pm), he reaches 90 ft. At 5:00 pm, he climbs 30 ft to reach 90 + 30 = 120 ft and touches the flag before slipping!"
+  }
+]

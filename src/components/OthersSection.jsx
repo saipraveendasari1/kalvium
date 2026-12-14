@@ -5,6 +5,7 @@ import {
   Brain,
   Calendar,
   Clock,
+  Compass,
   ArrowRight,
   ArrowLeft,
   ChevronRight,
@@ -12,6 +13,7 @@ import {
 } from 'lucide-react';
 import CalendarsModule from './calendars/CalendarsModule';
 import ClocksModule from './clocks/ClocksModule';
+import DirectionsModule from './directions/DirectionsModule';
 
 export default function OthersSection({ onSwitchToDevOps }) {
   const [selectedTopic, setSelectedTopic] = useState(null); // null | 'calendars'
@@ -36,6 +38,16 @@ export default function OthersSection({ onSwitchToDevOps }) {
       description:
         'Interactive animated SVG clocks for hand speeds, angle & reflex angle formulas, mirror images, 0°/90°/180° positions, striking intervals, and faulty clocks.',
       features: ['Animated Lecture', 'Angle & Mirror Solver', 'Practice Test (20 Qs)', 'Faulty & Striking Lab']
+    },
+    {
+      id: 'directions',
+      title: 'Direction Sense',
+      tag: 'Quantitative Aptitude • Interactive',
+      icon: Compass,
+      color: '#10b981',
+      description:
+        'Interactive 8-direction compass, 2D path tracer with Pythagoras, morning/evening shadow simulator, dial rotations, and 20 exam questions.',
+      features: ['Interactive Compass', '2D Path Tracer Lab', 'Sun & Shadow Rule', 'Practice Test (20 Qs)']
     }
   ];
 
@@ -110,6 +122,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
 
         {selectedTopic === 'calendars' && <CalendarsModule />}
         {selectedTopic === 'clocks' && <ClocksModule />}
+        {selectedTopic === 'directions' && <DirectionsModule />}
       </div>
     );
   }
