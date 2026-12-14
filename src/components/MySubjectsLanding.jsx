@@ -63,8 +63,8 @@ export default function MySubjectsLanding({
           iconColor: '#8b5cf6',
           iconBg: 'rgba(139, 92, 246, 0.12)',
           description:
-            'Quantitative Aptitude & Logical Reasoning topics including Calendars, Clocks, and Direction Sense with animated visuals, solvers, and practice tests.',
-          tag: '3 Topics Active',
+            'Quantitative Aptitude & Logical Reasoning topics including Calendars, Clocks, Direction Sense, and Blood Relations with animated visuals, solvers, and practice tests.',
+          tag: '4 Topics Active',
           isDevOps: false,
           isOthers: true,
           badge: 'Topics Available'

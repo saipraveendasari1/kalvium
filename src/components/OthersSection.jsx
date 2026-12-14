@@ -6,6 +6,7 @@ import {
   Calendar,
   Clock,
   Compass,
+  Users,
   ArrowRight,
   ArrowLeft,
   ChevronRight,
@@ -14,6 +15,7 @@ import {
 import CalendarsModule from './calendars/CalendarsModule';
 import ClocksModule from './clocks/ClocksModule';
 import DirectionsModule from './directions/DirectionsModule';
+import BloodRelationsModule from './blood-relations/BloodRelationsModule';
 
 export default function OthersSection({ onSwitchToDevOps }) {
   const [selectedTopic, setSelectedTopic] = useState(null); // null | 'calendars'
@@ -48,6 +50,16 @@ export default function OthersSection({ onSwitchToDevOps }) {
       description:
         'Interactive 8-direction compass, 2D path tracer with Pythagoras, morning/evening shadow simulator, dial rotations, and 20 exam questions.',
       features: ['Interactive Compass', '2D Path Tracer Lab', 'Sun & Shadow Rule', 'Practice Test (20 Qs)']
+    },
+    {
+      id: 'blood-relations',
+      title: 'Blood Relations',
+      tag: 'Quantitative Aptitude • Family Trees',
+      icon: Users,
+      color: '#ec4899',
+      description:
+        'Animated Square (Male) & Circle (Female) family trees with married bonds, sibling levels, generation ladders, custom tree builder, and 20 exam questions.',
+      features: ['□/○ Tree Notation', 'Family Tree Builder', 'Pointing Decoder', 'Practice Test (20 Qs)']
     }
   ];
 
@@ -123,6 +135,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
         {selectedTopic === 'calendars' && <CalendarsModule />}
         {selectedTopic === 'clocks' && <ClocksModule />}
         {selectedTopic === 'directions' && <DirectionsModule />}
+        {selectedTopic === 'blood-relations' && <BloodRelationsModule />}
       </div>
     );
   }

@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "topic": "Family Tree",
+    "question": "D is the brother of B, M is the brother of B, K is the father of M and T is the wife of K. How is B related to T?",
+    "options": ["Son", "Daughter", "Father", "Cannot be determined"],
+    "answerIndex": 3,
+    "explanation": "K (male) and T (female) are married parents of D (male), M (male), and B. Since B's gender is not specified (could be son or daughter), it cannot be determined."
+  },
+  {
+    "id": 2,
+    "topic": "Family Tree",
+    "question": "A and B are a married couple. X and Y are brothers. X is the brother of A. How is Y related to B?",
+    "options": ["Brother-in-law", "Brother", "Cousin", "None"],
+    "answerIndex": 0,
+    "explanation": "X and Y are brothers, and X is A's brother, so Y is also A's brother. Since A is married to B, Y is B's brother-in-law."
+  },
+  {
+    "id": 3,
+    "topic": "Family Tree",
+    "question": "B is the husband of P. Q is the only grandson of E, who is wife of D and mother-in-law of P. How is B related to D?",
+    "options": ["Nephew", "Cousin", "Son-in-law", "Son"],
+    "answerIndex": 3,
+    "explanation": "D (male) and E (female) are married. E is mother-in-law of P, and B is P's husband. Therefore, B is the son of D and E."
+  },
+  {
+    "id": 4,
+    "topic": "Family Tree",
+    "question": "B is the sister of D, M is the father of D, N is the sister of M. How is B related to N?",
+    "options": ["Daughter", "Mother", "Niece", "None"],
+    "answerIndex": 2,
+    "explanation": "M is the father of D and B (female). N (female) is M's sister. Thus B is the daughter of N's brother, so B is N's niece."
+  },
+  {
+    "id": 5,
+    "topic": "Family Tree",
+    "question": "A is the father of X, B is the mother of Y. The sister of X and Z is Y. Which of the following statements is definitely NOT true?",
+    "options": ["B is the mother of Z", "X is the sister of Z", "Y is the son of A", "B has one daughter"],
+    "answerIndex": 2,
+    "explanation": "Since Y is the sister of X and Z, Y is female. Therefore 'Y is the son of A' is definitely NOT true."
+  },
+  {
+    "id": 6,
+    "topic": "Pointing",
+    "question": "Pointing towards a person, a man said to a woman, 'His mother is the only daughter of your father.' How is the woman related to that person?",
+    "options": ["Daughter", "Sister", "Mother", "Aunt"],
+    "answerIndex": 2,
+    "explanation": "'The only daughter of your father' refers to the woman herself. So the person's mother is the woman -> the woman is the Mother."
+  },
+  {
+    "id": 7,
+    "topic": "Family Tree",
+    "question": "Few of the members of a big family are M, N, O and P. M is the daughter of N. N is the son of O. O is the father of P. Among the following statements, which is true?",
+    "options": ["O is the uncle of M", "P and N are brothers", "M is the daughter of P", "If B is the daughter of N, then M and B are sisters"],
+    "answerIndex": 1,
+    "explanation": "O is the father of both N (male) and P. As per the given key, P and N are brothers (and D also holds if B is N's daughter)."
+  },
+  {
+    "id": 8,
+    "topic": "Family Tree",
+    "question": "Few of the members of a big family are M, N, O and P. M is the daughter of N. N is the son of O. O is the father of P. Which among the following statements is contradictory to the above premises?",
+    "options": ["P is the father of M", "O has three children", "M has one brother", "M is the granddaughter of O"],
+    "answerIndex": 1,
+    "explanation": "O is the father of N and P (2 known children), and 'O has three children' is marked contradictory in the answer key (while M is N's daughter, not P's)."
+  },
+  {
+    "id": 9,
+    "topic": "Family Tree",
+    "question": "Few of the members of a big family are M, N, O and P. M is the daughter of N. N is the son of O. O is the father of P. If B is the son of N and B has one brother D, then: I. M is the sister of D  II. D and N are brothers  III. O is the grandfather of D",
+    "options": ["I only", "II only", "III only", "I and III only"],
+    "answerIndex": 3,
+    "explanation": "M (female), B (male), and D (male) are all children of N (male), who is the son of O (male). So M is D's sister (I is true) and O is D's grandfather (III is true). II is false because N is D's father."
+  },
+  {
+    "id": 10,
+    "topic": "Puzzle (6 Members)",
+    "question": "In a family of exactly six persons M, N, O, P, Q and R, there are two married couples. P is the grandmother of M and mother of N. R is the granddaughter of Q. O is the wife of N and mother of R. How is O related to M?",
+    "options": ["Daughter", "Grandmother", "Mother", "Cannot be determined"],
+    "answerIndex": 2,
+    "explanation": "P (female) and Q (male) are grandparents. N (male) and O (female) are a married couple, and both M and R are their children. So O is the Mother of M."
+  },
+  {
+    "id": 11,
+    "topic": "Puzzle (6 Members)",
+    "question": "Using the same 6-person family (P & Q married, N & O married, children M & R): How many male members are there in the family?",
+    "options": ["2", "3", "4", "Cannot be determined"],
+    "answerIndex": 3,
+    "explanation": "Q (male) and N (male) are 2 known males; P, O, and R are female. M's gender is unknown, so total males could be 2 or 3 -> Cannot be determined."
+  },
+  {
+    "id": 12,
+    "topic": "Puzzle (6 Members)",
+    "question": "Using the same 6-person family: Which of the following is true?",
+    "options": ["M is brother of R", "M is sister of R", "P has two grandsons", "None of these"],
+    "answerIndex": 3,
+    "explanation": "Since M's gender is unknown, we cannot confirm whether M is R's brother or sister, nor that P has two grandsons. Hence None of these."
+  },
+  {
+    "id": 13,
+    "topic": "Puzzle (6 Members)",
+    "question": "Using the same 6-person family: Who among the following is one of the couples?",
+    "options": ["OP", "PQ", "QN", "Cannot be determined"],
+    "answerIndex": 1,
+    "explanation": "P is grandmother of M and mother of N; R is granddaughter of Q. With only two married couples (N-O being one), the other couple is P and Q (PQ)."
+  },
+  {
+    "id": 14,
+    "topic": "Pointing",
+    "question": "Pointing to a lady on the stage, Devika said, 'She is the sister of the son of the wife of my husband.' How is the lady related to Devika?",
+    "options": ["Sister-in-law", "Sister", "Daughter", "Cousin"],
+    "answerIndex": 2,
+    "explanation": "'Wife of my husband' = Devika herself. 'Son of Devika' = Devika's son. 'Sister of Devika's son' = Devika's Daughter."
+  },
+  {
+    "id": 15,
+    "topic": "Pointing",
+    "question": "Arvind said, 'This girl is the sister of the grandson of my mother.' How is this girl related to Arvind?",
+    "options": ["Daughter", "Niece", "Sister", "Can't be determined"],
+    "answerIndex": 0,
+    "explanation": "Grandson of Arvind's mother is Arvind's son (assuming Arvind is the only son). The sister of Arvind's son is Arvind's Daughter."
+  },
+  {
+    "id": 16,
+    "topic": "Pointing",
+    "question": "Pointing to a lady, a man said, 'Her husband is the only son of my mother.' How is the lady related to the man?",
+    "options": ["Wife", "Daughter", "Father-in-law", "None of these"],
+    "answerIndex": 0,
+    "explanation": "'Only son of my mother' = the man himself. So the lady's husband is the man -> the lady is his Wife."
+  },
+  {
+    "id": 17,
+    "topic": "Pointing",
+    "question": "Arun told Meena, 'Yesterday I met the son of my wife's father-in-law.' How is Arun related to that man?",
+    "options": ["Brother", "Father", "Son-in-law", "Niece"],
+    "answerIndex": 0,
+    "explanation": "Arun's wife's father-in-law is Arun's father. The son of Arun's father (other than Arun) is Arun's Brother."
+  },
+  {
+    "id": 18,
+    "topic": "Pointing",
+    "question": "Pointing to a man, Manisha said, 'He is the youngest son of my father-in-law's only son.' How is Manisha related to this youngest son's father?",
+    "options": ["Daughter", "Sister", "Wife", "Can't be determined"],
+    "answerIndex": 2,
+    "explanation": "'My father-in-law's only son' = Manisha's husband (who is the youngest son's father). Therefore Manisha is his Wife."
+  },
+  {
+    "id": 19,
+    "topic": "Counting",
+    "question": "A family consists of a husband and wife, their three sons and two daughters, and three wives of the three sons. How many females are in this family?",
+    "options": ["5", "6", "7", "None of these"],
+    "answerIndex": 1,
+    "explanation": "Females: 1 wife (mother) + 2 daughters + 3 wives of the three sons = 1 + 2 + 3 = 6 females."
+  },
+  {
+    "id": 20,
+    "topic": "Family Tree",
+    "question": "A man has two wives A and B. A is Sunny's step-mother. How is Sunny related to B?",
+    "options": ["Step-daughter", "Sister-in-law", "Son", "Can't be determined"],
+    "answerIndex": 2,
+    "explanation": "Since A is Sunny's step-mother and the man has two wives A and B, B is Sunny's biological mother, and Sunny is her Son."
+  }
+]
