@@ -11,6 +11,7 @@ import {
   ArrowRight, 
   Sparkles,
   Layers,
+  Brain,
   Menu,
   X
 } from 'lucide-react';
@@ -57,16 +58,16 @@ export default function MySubjectsLanding({
         },
         {
           id: 'others',
-          title: 'Others',
-          icon: Layers,
+          title: 'Aptitude',
+          icon: Brain,
           iconColor: '#8b5cf6',
           iconBg: 'rgba(139, 92, 246, 0.12)',
           description:
-            'Workspace for additional 5th semester subjects, elective courseware, custom lab modules, viva questions, and command cheat sheets. Ready for your notes and syllabus.',
-          tag: 'Modular Workspace',
+            'Quantitative Aptitude & Logical Reasoning topics including Calendars (odd days, modulo solvers, Mod 7 & 4 lab, and practice tests).',
+          tag: '1 Topic Active',
           isDevOps: false,
           isOthers: true,
-          badge: 'Ready for Input'
+          badge: 'Topics Available'
         }
       ]
     }

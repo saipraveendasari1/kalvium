@@ -16,6 +16,7 @@ import MySubjectsLanding from './components/MySubjectsLanding';
 import FloatingChatWidget from './components/FloatingChatWidget';
 import SubjectDetailView from './components/SubjectDetailView';
 import PythonPathHelper from './components/PythonPathHelper';
+import OthersSection from './components/OthersSection';
 import { Code, CheckCircle2, GitBranch, AlertTriangle, ArrowLeft } from 'lucide-react';
 
 export default function App() {
@@ -192,7 +193,7 @@ export default function App() {
                   <span>Semester 5</span>
                   <span>&bull;</span>
                   <strong style={{ color: 'var(--text-main)' }}>
-                    {activeSubject === 'devops' ? 'DevOps Foundations' : 'Others'}
+                    {activeSubject === 'devops' ? 'DevOps Foundations' : 'Aptitude'}
                   </strong>
                 </div>
               </div>

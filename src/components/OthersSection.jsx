@@ -1,75 +1,117 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { 
-  FolderPlus, 
-  Layers, 
-  Sparkles, 
-  BookOpen, 
-  Cpu, 
-  Terminal, 
-  Code2, 
-  CheckCircle2, 
-  Plus, 
+import {
+  Sparkles,
+  Brain,
+  Calendar,
   ArrowRight,
-  FileCode,
-  Compass
+  ArrowLeft,
+  ChevronRight,
+  BookOpen
 } from 'lucide-react';
+import CalendarsModule from './calendars/CalendarsModule';
 
 export default function OthersSection({ onSwitchToDevOps }) {
-  const [selectedCategory, setSelectedCategory] = useState('all');
+  const [selectedTopic, setSelectedTopic] = useState(null); // null | 'calendars'
 
-  const placeholderModules = [
+  const topics = [
     {
-      id: 'module-1',
-      title: 'Module 1: Practical & Labs',
-      badge: 'Ready for Setup',
-      icon: Terminal,
-      color: '#3b82f6',
-      description: 'Ready to receive custom lab instructions, commands, step-by-step guides, and screenshots.',
-      tag: 'Lab Exercises'
-    },
-    {
-      id: 'module-2',
-      title: 'Module 2: Code & Automation',
-      badge: 'Ready for Setup',
-      icon: Code2,
-      color: '#8b5cf6',
-      description: 'Ready to embed scripts, test runners, configuration files, and code execution examples.',
-      tag: 'Scripts & Code'
-    },
-    {
-      id: 'module-3',
-      title: 'Module 3: Tools & Environment',
-      badge: 'Ready for Setup',
-      icon: Cpu,
-      color: '#10b981',
-      description: 'Setup guides, software dependencies, Docker, Kubernetes, or cloud infrastructure steps.',
-      tag: 'Infrastructure'
-    },
-    {
-      id: 'module-4',
-      title: 'Module 4: Reference & Cheat Sheet',
-      badge: 'Ready for Setup',
-      icon: BookOpen,
-      color: '#f59e0b',
-      description: 'Command cheatsheets, viva questions, troubleshooting tips, and interview notes.',
-      tag: 'Documentation'
+      id: 'calendars',
+      title: 'Calendars',
+      tag: 'Session 07 • Quantitative Aptitude',
+      icon: Calendar,
+      color: '#6366f1',
+      description:
+        'Master odd days, leap year rules, century codes, date & modulo solvers, Mod 7 & 4 playground, and 25+ exam-style practice questions.',
+      features: ['Lecture Notes', 'Date & Modulo Solver', 'Practice Test & Mistakes', 'Mod 7 & 4 Lab']
     }
   ];
 
+  // If a topic (Calendars) is open, render it with a breadcrumb back to Aptitude Topics
+  if (selectedTopic === 'calendars') {
+    return (
+      <div style={{ paddingBottom: '60px' }}>
+        {/* Breadcrumb & Back Bar */}
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: '12px',
+            marginBottom: '20px',
+            padding: '12px 18px',
+            background: 'var(--bg-card)',
+            border: '1px solid var(--border-medium)',
+            borderRadius: 'var(--radius-md)',
+            boxShadow: 'var(--shadow-sm)'
+          }}
+        >
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap', fontSize: '13.5px' }}>
+            <button
+              onClick={() => setSelectedTopic(null)}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                background: 'none',
+                border: 'none',
+                color: '#8b5cf6',
+                fontWeight: 700,
+                cursor: 'pointer',
+                padding: 0
+              }}
+            >
+              <ArrowLeft size={15} />
+              <span>Aptitude</span>
+            </button>
+            <ChevronRight size={14} color="var(--text-dim)" />
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--text-main)', fontWeight: 800 }}>
+              <Calendar size={14} color="#6366f1" />
+              <span>Calendars</span>
+            </span>
+          </div>
+
+          <button
+            onClick={onSwitchToDevOps}
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              background: 'var(--bg-surface)',
+              border: '1px solid var(--border-medium)',
+              color: 'var(--text-main)',
+              padding: '6px 14px',
+              borderRadius: 'var(--radius-full)',
+              fontSize: '12.5px',
+              fontWeight: 700,
+              cursor: 'pointer'
+            }}
+          >
+            <span>Switch to DevOps</span>
+            <ArrowRight size={13} />
+          </button>
+        </div>
+
+        <CalendarsModule />
+      </div>
+    );
+  }
+
   return (
     <div style={{ paddingBottom: '60px' }}>
-      {/* Hero Banner for Others */}
+      {/* Hero Banner for Aptitude */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5 }}
+        transition={{ duration: 0.45 }}
         style={{
-          background: 'linear-gradient(135deg, rgba(139, 92, 246, 0.12) 0%, rgba(59, 130, 246, 0.08) 50%, rgba(16, 185, 129, 0.08) 100%)',
+          background:
+            'linear-gradient(135deg, rgba(139, 92, 246, 0.12) 0%, rgba(59, 130, 246, 0.08) 50%, rgba(16, 185, 129, 0.08) 100%)',
           border: '1.5px solid rgba(139, 92, 246, 0.3)',
           borderRadius: 'var(--radius-lg)',
-          padding: '36px 32px',
-          marginBottom: '32px',
+          padding: '32px 28px',
+          marginBottom: '28px',
           position: 'relative',
           overflow: 'hidden',
           boxShadow: 'var(--shadow-md)',
@@ -87,7 +129,22 @@ export default function OthersSection({ onSwitchToDevOps }) {
           }}
         />
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px', flexWrap: 'wrap' }}>
+          <div
+            style={{
+              width: '40px',
+              height: '40px',
+              borderRadius: '12px',
+              background: 'linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              color: '#ffffff',
+              boxShadow: '0 4px 14px rgba(139, 92, 246, 0.4)'
+            }}
+          >
+            <Brain size={22} />
+          </div>
           <span
             style={{
               padding: '4px 12px',
@@ -105,7 +162,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
             }}
           >
             <Sparkles size={13} color="#c084fc" />
-            Subject: Others
+            Subject: Aptitude
           </span>
           <span
             style={{
@@ -118,19 +175,19 @@ export default function OthersSection({ onSwitchToDevOps }) {
               fontWeight: 700
             }}
           >
-            Partition Active
+            {topics.length} Topic Active
           </span>
         </div>
 
         <h1
           style={{
-            fontSize: 'clamp(28px, 4vw, 38px)',
+            fontSize: 'clamp(26px, 4vw, 36px)',
             fontWeight: 900,
             letterSpacing: '-0.02em',
-            marginBottom: '12px'
+            marginBottom: '10px'
           }}
         >
-          Others / Additional Subjects{' '}
+          Aptitude{' '}
           <span
             style={{
               background: 'linear-gradient(135deg, #a78bfa 0%, #38bdf8 100%)',
@@ -138,7 +195,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
               WebkitTextFillColor: 'transparent'
             }}
           >
-            Workspace
+            Topics &amp; Practice
           </span>
         </h1>
 
@@ -148,32 +205,13 @@ export default function OthersSection({ onSwitchToDevOps }) {
             color: 'var(--text-muted)',
             maxWidth: '750px',
             lineHeight: 1.6,
-            marginBottom: '22px'
+            marginBottom: '20px'
           }}
         >
-          This subject is partitioned and ready to be customized. Whatever topics, syllabus, lab exercises, 
-          or code examples you provide will be structured directly into this section.
+          Select a topic below to access lecture notes, interactive solvers, modulo labs, and timed practice tests.
         </p>
 
-        {/* Quick Info & Action Bar */}
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '14px', alignItems: 'center' }}>
-          <div
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '10px',
-              background: 'var(--bg-card)',
-              border: '1px solid var(--border-medium)',
-              padding: '8px 18px',
-              borderRadius: 'var(--radius-full)',
-              fontSize: '13px',
-              fontWeight: 600
-            }}
-          >
-            <CheckCircle2 size={16} color="#10b981" />
-            <span>Status: Ready for your input</span>
-          </div>
-
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center' }}>
           <button
             onClick={onSwitchToDevOps}
             style={{
@@ -183,12 +221,11 @@ export default function OthersSection({ onSwitchToDevOps }) {
               background: 'var(--bg-surface)',
               border: '1px solid var(--border-medium)',
               color: 'var(--text-main)',
-              padding: '8px 18px',
+              padding: '9px 18px',
               borderRadius: 'var(--radius-full)',
               fontSize: '13px',
               fontWeight: 700,
-              cursor: 'pointer',
-              transition: 'all 0.2s ease'
+              cursor: 'pointer'
             }}
           >
             <span>Switch back to DevOps</span>
@@ -197,106 +234,57 @@ export default function OthersSection({ onSwitchToDevOps }) {
         </div>
       </motion.div>
 
-      {/* Instructions Waiting Callout */}
-      <motion.div
-        initial={{ opacity: 0, y: 15 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.1 }}
+      {/* Topics Section */}
+      <div
         style={{
           background: 'var(--bg-card)',
-          border: '1px solid rgba(59, 130, 246, 0.3)',
-          borderRadius: 'var(--radius-md)',
-          padding: '24px 28px',
-          marginBottom: '32px',
-          display: 'flex',
-          alignItems: 'flex-start',
-          gap: '18px',
+          border: '1px solid var(--border-medium)',
+          borderRadius: 'var(--radius-lg)',
+          padding: '24px',
           boxShadow: 'var(--shadow-sm)'
         }}
       >
         <div
           style={{
-            width: '44px',
-            height: '44px',
-            borderRadius: '12px',
-            background: 'linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%)',
             display: 'flex',
             alignItems: 'center',
-            justifyContent: 'center',
-            color: '#fff',
-            flexShrink: 0,
-            boxShadow: '0 4px 14px rgba(139, 92, 246, 0.4)'
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: '12px',
+            marginBottom: '20px',
+            paddingBottom: '14px',
+            borderBottom: '1px solid var(--border-subtle)'
           }}
         >
-          <Compass size={22} />
-        </div>
-        <div>
-          <h3 style={{ fontSize: '18px', fontWeight: 800, marginBottom: '6px' }}>
-            Awaiting Your Content Instructions
-          </h3>
-          <p style={{ fontSize: '14px', color: 'var(--text-muted)', lineHeight: 1.6 }}>
-            Share the details of what you'd like to include here! For example:
-          </p>
-          <ul
-            style={{
-              margin: '10px 0 0 18px',
-              fontSize: '13.5px',
-              color: 'var(--text-main)',
-              lineHeight: 1.7
-            }}
-          >
-            <li><strong>Subject Name & Topics:</strong> e.g., Cloud Computing, Linux Administration, Docker & Containers, or Python.</li>
-            <li><strong>Lab Exercises:</strong> Step-by-step practical guides, commands, test cases, and outputs.</li>
-            <li><strong>Simulators & Interactivity:</strong> Code playgrounds, terminal mockups, or custom checklists.</li>
-          </ul>
-        </div>
-      </motion.div>
-
-      {/* Modular Structure Preview */}
-      <div style={{ marginBottom: '20px' }}>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '18px' }}>
-          <div>
-            <h2 style={{ fontSize: '20px', fontWeight: 800 }}>Available Subject Slots</h2>
-            <p style={{ fontSize: '13px', color: 'var(--text-dim)' }}>
-              These slots will be populated immediately according to your instructions.
-            </p>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <BookOpen size={18} color="#8b5cf6" />
+            <h2 style={{ fontSize: '18px', fontWeight: 800, margin: 0 }}>Aptitude Topics</h2>
           </div>
-          <span
-            style={{
-              padding: '4px 12px',
-              borderRadius: 'var(--radius-full)',
-              background: 'var(--bg-surface)',
-              border: '1px solid var(--border-medium)',
-              fontSize: '12px',
-              fontWeight: 700,
-              color: 'var(--text-muted)'
-            }}
-          >
-            4 Slots Ready
+          <span style={{ fontSize: '12px', color: 'var(--text-dim)', fontWeight: 600 }}>
+            Click a topic to launch
           </span>
         </div>
 
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
             gap: '18px'
           }}
         >
-          {placeholderModules.map((mod, idx) => {
-            const Icon = mod.icon;
+          {topics.map((topic) => {
+            const TopicIcon = topic.icon;
             return (
               <motion.div
-                key={mod.id}
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.1 * idx }}
+                key={topic.id}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
+                onClick={() => setSelectedTopic(topic.id)}
                 style={{
-                  background: 'var(--bg-card)',
-                  border: '1px solid var(--border-medium)',
+                  background: 'var(--bg-surface-elevated)',
+                  border: '1.5px solid rgba(99, 102, 241, 0.35)',
                   borderRadius: 'var(--radius-md)',
                   padding: '22px',
+                  cursor: 'pointer',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',
@@ -305,42 +293,67 @@ export default function OthersSection({ onSwitchToDevOps }) {
                 }}
               >
                 <div>
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px' }}>
-                    <div
-                      style={{
-                        width: '38px',
-                        height: '38px',
-                        borderRadius: '10px',
-                        background: `${mod.color}18`,
-                        border: `1px solid ${mod.color}40`,
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        color: mod.color
-                      }}
-                    >
-                      <Icon size={18} />
+                  {/* Icon followed by topic name */}
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px', gap: '12px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                      <div
+                        style={{
+                          width: '42px',
+                          height: '42px',
+                          borderRadius: '11px',
+                          background: `${topic.color}22`,
+                          border: `1px solid ${topic.color}50`,
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          color: topic.color,
+                          flexShrink: 0
+                        }}
+                      >
+                        <TopicIcon size={22} />
+                      </div>
+                      <h3 style={{ fontSize: '19px', fontWeight: 800, margin: 0 }}>
+                        {topic.title}
+                      </h3>
                     </div>
+
                     <span
                       style={{
                         fontSize: '11px',
                         fontWeight: 700,
-                        padding: '3px 8px',
-                        borderRadius: '6px',
-                        background: 'rgba(255, 255, 255, 0.06)',
-                        color: 'var(--text-dim)'
+                        padding: '3px 10px',
+                        borderRadius: 'var(--radius-full)',
+                        background: 'rgba(99, 102, 241, 0.15)',
+                        color: '#818cf8',
+                        whiteSpace: 'nowrap'
                       }}
                     >
-                      {mod.tag}
+                      {topic.tag}
                     </span>
                   </div>
 
-                  <h3 style={{ fontSize: '16px', fontWeight: 800, marginBottom: '8px' }}>
-                    {mod.title}
-                  </h3>
-                  <p style={{ fontSize: '13px', color: 'var(--text-muted)', lineHeight: 1.55 }}>
-                    {mod.description}
+                  <p style={{ fontSize: '13.5px', color: 'var(--text-muted)', lineHeight: 1.55, marginBottom: '14px' }}>
+                    {topic.description}
                   </p>
+
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                    {topic.features.map((feat) => (
+                      <span
+                        key={feat}
+                        style={{
+                          fontSize: '11px',
+                          fontWeight: 600,
+                          padding: '3px 9px',
+                          borderRadius: '6px',
+                          background: 'var(--bg-card)',
+                          border: '1px solid var(--border-medium)',
+                          color: 'var(--text-main)'
+                        }}
+                      >
+                        {feat}
+                      </span>
+                    ))}
+                  </div>
                 </div>
 
                 <div
@@ -350,19 +363,13 @@ export default function OthersSection({ onSwitchToDevOps }) {
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-between',
-                    fontSize: '12px',
-                    color: 'var(--text-dim)'
+                    fontSize: '13px',
+                    fontWeight: 700,
+                    color: '#818cf8'
                   }}
                 >
-                  <span>Awaiting instructions</span>
-                  <div
-                    style={{
-                      width: '8px',
-                      height: '8px',
-                      borderRadius: '50%',
-                      background: '#38bdf8'
-                    }}
-                  />
+                  <span>Open {topic.title}</span>
+                  <ArrowRight size={15} />
                 </div>
               </motion.div>
             );

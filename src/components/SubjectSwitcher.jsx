@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Terminal, Layers, Sparkles } from 'lucide-react';
+import { Terminal, Brain, Sparkles } from 'lucide-react';
 
 export default function SubjectSwitcher({ activeSubject, setActiveSubject }) {
   const subjects = [
@@ -16,10 +16,10 @@ export default function SubjectSwitcher({ activeSubject, setActiveSubject }) {
     },
     {
       id: 'others',
-      title: 'Others',
-      subtitle: 'Additional Subjects, Modules & Custom Labs',
-      badge: 'Ready for Input',
-      icon: Layers,
+      title: 'Aptitude',
+      subtitle: 'Quantitative Aptitude, Topics & Practice',
+      badge: '1 Topic Active',
+      icon: Brain,
       activeColor: '#8b5cf6',
       activeGradient: 'linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%)',
       glow: '0 4px 20px rgba(139, 92, 246, 0.4)'

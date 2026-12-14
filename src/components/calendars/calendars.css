@@ -1,0 +1,238 @@
+/* Scoped styles for Aptitude -> Calendars module */
+.calendars-module {
+  --bg-gradient: radial-gradient(circle at 10% 20%, #0d1117 0%, #161b22 100%);
+  --surface-0: #0d1117;
+  --surface-1: #161b22;
+  --surface-2: #21262d;
+  --surface-card: rgba(22, 27, 34, 0.85);
+  --border-color: rgba(240, 246, 252, 0.12);
+  --border-focus: #58a6ff;
+
+  --accent-indigo: #6366f1;
+  --accent-purple: #a855f7;
+  --accent-blue: #388bfd;
+  --accent-green: #238636;
+  --accent-green-bright: #3fb950;
+  --accent-amber: #d29922;
+  --accent-red: #f85149;
+  --accent-cyan: #39c5cf;
+
+  --cal-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --cal-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --cal-shadow-glow: 0 0 20px rgba(99, 102, 241, 0.25);
+
+  --cal-radius-sm: 8px;
+  --cal-radius-md: 12px;
+  --cal-radius-lg: 16px;
+  --cal-radius-xl: 24px;
+
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+[data-theme="light"] .calendars-module {
+  --bg-gradient: radial-gradient(circle at 10% 20%, #f6f8fa 0%, #e8edf3 100%);
+  --surface-0: #f6f8fa;
+  --surface-1: #ffffff;
+  --surface-2: #f0f3f6;
+  --surface-card: rgba(255, 255, 255, 0.95);
+  --border-color: rgba(31, 35, 40, 0.15);
+  --border-focus: #0969da;
+
+  --accent-indigo: #4f46e5;
+  --accent-purple: #9333ea;
+  --accent-blue: #0969da;
+  --accent-green: #1a7f37;
+  --accent-green-bright: #2da44e;
+  --accent-amber: #9a6700;
+  --accent-red: #cf222e;
+  --accent-cyan: #059669;
+
+  --cal-shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.06);
+  --cal-shadow-md: 0 8px 20px rgba(0, 0, 0, 0.08);
+  --cal-shadow-glow: 0 0 20px rgba(79, 70, 229, 0.15);
+}
+
+.calendars-module .mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.calendars-module .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0 20px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.calendars-module .nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.calendars-module .brand-badge {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, var(--accent-indigo), var(--accent-purple));
+  border-radius: var(--cal-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: var(--cal-shadow-glow);
+  color: white;
+}
+
+.calendars-module .brand-text h1 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ffffff 40%, var(--accent-purple) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+
+[data-theme="light"] .calendars-module .brand-text h1 {
+  background: linear-gradient(135deg, #0969da 30%, #9333ea 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.calendars-module .brand-text p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.calendars-module .nav-links {
+  display: flex;
+  gap: 8px;
+  background: var(--surface-2);
+  padding: 6px;
+  border-radius: var(--cal-radius-lg);
+  border: 1px solid var(--border-color);
+  flex-wrap: wrap;
+}
+
+.calendars-module .nav-tab-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  padding: 8px 16px;
+  border-radius: var(--cal-radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.calendars-module .nav-tab-btn:hover {
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.calendars-module .nav-tab-btn.active {
+  background: linear-gradient(135deg, var(--accent-indigo), #7c3aed);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+}
+
+/* Glass Card */
+.calendars-module .glass-card {
+  background: var(--surface-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--cal-radius-xl);
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--cal-shadow-md);
+}
+
+.calendars-module .card-header {
+  margin-bottom: 20px;
+}
+
+.calendars-module .card-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.calendars-module .card-subtitle {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* Badges */
+.calendars-module .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.calendars-module .badge-indigo { background: rgba(99, 102, 241, 0.15); color: var(--accent-indigo); }
+.calendars-module .badge-green { background: rgba(63, 185, 80, 0.15); color: var(--accent-green-bright); }
+.calendars-module .badge-amber { background: rgba(210, 153, 34, 0.15); color: var(--accent-amber); }
+.calendars-module .badge-red { background: rgba(248, 81, 73, 0.15); color: var(--accent-red); }
+
+/* Buttons */
+.calendars-module .btn-primary {
+  background: linear-gradient(135deg, var(--accent-indigo), #7c3aed);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--cal-radius-md);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+}
+
+.calendars-module .btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(99, 102, 241, 0.45);
+}
+
+.calendars-module .btn-secondary {
+  background: var(--surface-2);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  padding: 10px 18px;
+  border-radius: var(--cal-radius-md);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.calendars-module .btn-secondary:hover {
+  border-color: var(--border-focus);
+}
+
+@media (max-width: 768px) {
+  .calendars-module .navbar { flex-direction: column; align-items: stretch; }
+  .calendars-module .nav-links { overflow-x: auto; }
+}

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Sun, Moon, Terminal, Server, Layers, Sparkles } from 'lucide-react';
+import { Sun, Moon, Terminal, Server, Brain, Sparkles } from 'lucide-react';
 
 export default function Header({
   theme,
@@ -78,11 +78,11 @@ export default function Header({
               transition: 'background 0.3s ease'
             }}
           >
-            {activeSubject === 'devops' ? <Terminal size={20} strokeWidth={2.5} /> : <Layers size={20} strokeWidth={2.5} />}
+            {activeSubject === 'devops' ? <Terminal size={20} strokeWidth={2.5} /> : <Brain size={20} strokeWidth={2.5} />}
           </div>
           <div>
             <div style={{ fontSize: '17px', fontWeight: 800, letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span>{activeSubject === 'devops' ? 'DevOps Lab' : 'Others Subject'}</span>
+              <span>{activeSubject === 'devops' ? 'DevOps Lab' : 'Aptitude'}</span>
               <span
                 style={{
                   fontSize: '11px',
@@ -94,12 +94,12 @@ export default function Header({
                   border: '1px solid var(--border-accent)'
                 }}
               >
-                {activeSubject === 'devops' ? 'v2.580.1' : 'Workspace'}
+                {activeSubject === 'devops' ? 'v2.580.1' : 'Quant & Reasoning'}
               </span>
             </div>
             <div style={{ fontSize: '12px', color: 'var(--text-dim)', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Server size={12} />
-              <span>{activeSubject === 'devops' ? 'Jenkins • localhost:8000' : 'Subject Hub • Ready'}</span>
+              <span>{activeSubject === 'devops' ? 'Jenkins • localhost:8000' : 'Topics & Practice'}</span>
             </div>
           </div>
         </motion.div>
@@ -163,8 +163,8 @@ export default function Header({
                 boxShadow: activeSubject === 'others' ? '0 2px 10px rgba(139, 92, 246, 0.4)' : 'none'
               }}
             >
-              <Layers size={14} />
-              <span>Others</span>
+              <Brain size={14} />
+              <span>Aptitude</span>
             </button>
           </div>
 
