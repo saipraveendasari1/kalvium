@@ -8,6 +8,11 @@ import {
   Compass,
   Users,
   TrendingUp,
+  BadgePercent,
+  Scale,
+  Divide,
+  Percent,
+  Binary,
   ArrowRight,
   ArrowLeft,
   ChevronRight,
@@ -18,6 +23,16 @@ import ClocksModule from './clocks/ClocksModule';
 import DirectionsModule from './directions/DirectionsModule';
 import BloodRelationsModule from './blood-relations/BloodRelationsModule';
 import InterestModule from './interest/InterestModule';
+import AptitudeTopicModule from './aptitude/AptitudeTopicModule';
+import {
+  OddManOutVisualizer,
+  ProfitLossVisualizer,
+  EquationsAgesVisualizer,
+  RatioProportionVisualizer,
+  PercentagesVisualizer,
+  CodingDecodingVisualizer
+} from './aptitude/TopicVisualizers';
+import { EXTRA_APTITUDE_TOPICS } from '../data/aptitudeTopicsConfig';
 
 export default function OthersSection({ onSwitchToDevOps }) {
   const [selectedTopic, setSelectedTopic] = useState(null); // null | 'calendars'
@@ -72,6 +87,60 @@ export default function OthersSection({ onSwitchToDevOps }) {
       description:
         'Animated SI vs CI growth charts, annual/half-yearly/quarterly compounding, 2-year & 3-year difference shortcuts, and 27 exam questions.',
       features: ['Growth Charts', 'SI vs CI Calculator', 'Difference Shortcuts', 'Practice Test (27 Qs)']
+    },
+    {
+      id: 'odd-man-out',
+      title: 'Odd Man Out',
+      tag: 'Session 05 • Classification',
+      icon: Sparkles,
+      color: '#f43f5e',
+      description: 'Number series, primes, squares/cubes, letter place-value differences, opposite pairs, and semantic groups.',
+      features: ['Pattern Analyzer', 'Prime/Cube Rules', '21 Questions']
+    },
+    {
+      id: 'profit-loss',
+      title: 'Profit, Loss & Discount',
+      tag: 'Session 06 • Commercial Math',
+      icon: BadgePercent,
+      color: '#10b981',
+      description: 'CP, MP, SP, false weights, same-SP profit/loss traps, successive discounts, and partnership shares.',
+      features: ['CP→MP→SP Lab', 'False Weight Trap', '18 Questions']
+    },
+    {
+      id: 'equations-ages',
+      title: 'Simple Equations & Ages',
+      tag: 'Session 01 • Algebra & Ages',
+      icon: Scale,
+      color: '#6366f1',
+      description: 'Word-to-equation balancing, 2-digit numbers, heads & legs, and interactive past/present/future age timelines.',
+      features: ['Age Timeline Lab', 'Balancing Method', '18 Questions']
+    },
+    {
+      id: 'ratio-proportion',
+      title: 'Ratio, Proportion & Variation',
+      tag: 'Session 03 • Proportions',
+      icon: Divide,
+      color: '#0ea5e9',
+      description: 'Combined ratios (a:b:c), mean/third/fourth proportionals, mixtures, and direct/inverse variation.',
+      features: ['Ratio Combiner', 'Variation Rules', '18 Questions']
+    },
+    {
+      id: 'percentages',
+      title: 'Percentages',
+      tag: 'Session 04 • Core Arithmetic',
+      icon: Percent,
+      color: '#8b5cf6',
+      description: 'Fraction-to-% shortcuts, successive % change, consumption reduction, Venn pass/fail, and elections.',
+      features: ['Successive % Lab', 'Fraction Table', '16 Questions']
+    },
+    {
+      id: 'coding-decoding',
+      title: 'Coding & Decoding',
+      tag: 'Session 05 • Logical Reasoning',
+      icon: Binary,
+      color: '#f59e0b',
+      description: 'A=1..Z=26 place values, Opposite Pairs (sum=27), letter shifts, reversals, and sentence coding.',
+      features: ['Live Cipher Lab', 'Opposite Pairs', '17 Questions']
     }
   ];
 
@@ -149,6 +218,29 @@ export default function OthersSection({ onSwitchToDevOps }) {
         {selectedTopic === 'directions' && <DirectionsModule />}
         {selectedTopic === 'blood-relations' && <BloodRelationsModule />}
         {selectedTopic === 'interest' && <InterestModule />}
+        {EXTRA_APTITUDE_TOPICS[selectedTopic] && (() => {
+          const cfg = EXTRA_APTITUDE_TOPICS[selectedTopic];
+          const visMap = {
+            'odd-man-out': OddManOutVisualizer,
+            'profit-loss': ProfitLossVisualizer,
+            'equations-ages': EquationsAgesVisualizer,
+            'ratio-proportion': RatioProportionVisualizer,
+            'percentages': PercentagesVisualizer,
+            'coding-decoding': CodingDecodingVisualizer
+          };
+          return (
+            <AptitudeTopicModule
+              title={cfg.title}
+              subtitle={cfg.subtitle}
+              badgeText={cfg.badgeText}
+              accentGradient={cfg.accentGradient}
+              icon={activeTopicObj.icon}
+              lectureSections={cfg.lectureSections}
+              visualizer={visMap[selectedTopic]}
+              questions={cfg.questions}
+            />
+          );
+        })()}
       </div>
     );
   }

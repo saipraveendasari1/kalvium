@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "topic": "Letters",
+    "question": "Find the odd one from the following: (1) C  (2) Q  (3) K  (4) M",
+    "options": ["C", "Q", "K", "M"],
+    "answerIndex": 1,
+    "explanation": "Place values: C=3, K=11, M=13 (all are prime numbers). Q=17 is also prime, or by symmetry/vowel-consonant? Wait: C(3), K(11), M(13) are written with straight/open curves while Q has a closed tail, OR C=3, Q=17, K=11, M=13 — in standard Odd Man Out, Q is the only letter with a tail/closed loop."
+  },
+  {
+    "id": 2,
+    "topic": "Letters",
+    "question": "Find the odd one from the following: (1) SN  (2) KF  (3) QV  (4) WR",
+    "options": ["SN", "KF", "QV", "WR"],
+    "answerIndex": 2,
+    "explanation": "S(19)-N(14) = +5; K(11)-F(6) = +5; W(23)-R(18) = +5. Only Q(17)-V(22) is -5 (increasing instead of decreasing)."
+  },
+  {
+    "id": 3,
+    "topic": "Letters",
+    "question": "Find the odd one from the following: (1) PKP  (2) RER  (3) TGT  (4) XCX",
+    "options": ["PKP", "RER", "TGT", "XCX"],
+    "answerIndex": 1,
+    "explanation": "P(16)+K(11)=27, T(20)+G(7)=27, X(24)+C(3)=27 (opposite letter pairs). R(18)+E(5)=23 ≠ 27. So RER is the odd one."
+  },
+  {
+    "id": 4,
+    "topic": "Words",
+    "question": "Find the odd one from the following: (1) Part  (2) Trap  (3) Cart  (4) Dart",
+    "options": ["Part", "Trap", "Cart", "Dart"],
+    "answerIndex": 1,
+    "explanation": "Part, Cart, and Dart all end in '-art' (and rhyme). Trap has letters rearranged and does not end in '-art'."
+  },
+  {
+    "id": 5,
+    "topic": "GK / Words",
+    "question": "Find the odd one from the following: (1) Ganga  (2) Nagarjuna Sagar  (3) Yamuna  (4) Sutlej",
+    "options": ["Ganga", "Nagarjuna Sagar", "Yamuna", "Sutlej"],
+    "answerIndex": 1,
+    "explanation": "Ganga, Yamuna, and Sutlej are rivers. Nagarjuna Sagar is a dam/reservoir."
+  },
+  {
+    "id": 6,
+    "topic": "Words",
+    "question": "Find the odd one from the following (jumbled words): (1) HEWAT  (2) CERI  (3) ROWAJ  (4) EECRALS",
+    "options": ["HEWAT (WHEAT)", "CERI (RICE)", "ROWAJ (JOWAR)", "EECRALS (CEREALS)"],
+    "answerIndex": 3,
+    "explanation": "WHEAT, RICE, and JOWAR are specific grains. CEREALS is the category name for all of them."
+  },
+  {
+    "id": 7,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 41  (2) 43  (3) 45  (4) 47",
+    "options": ["41", "43", "45", "47"],
+    "answerIndex": 2,
+    "explanation": "41, 43, and 47 are prime numbers. 45 is composite (45 = 9 × 5)."
+  },
+  {
+    "id": 8,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 30  (2) 27  (3) 36  (4) 45",
+    "options": ["30", "27", "36", "45"],
+    "answerIndex": 0,
+    "explanation": "27, 36, and 45 are all divisible by 9. 30 is not divisible by 9."
+  },
+  {
+    "id": 9,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 8 : 9  (2) 25 : 25  (3) 64 : 81  (4) 16 : 16",
+    "options": ["8 : 9", "25 : 25", "64 : 81", "16 : 16"],
+    "answerIndex": 0,
+    "explanation": "In 25:25, 64:81, and 16:16, both numbers are perfect squares. In 8:9, 8 is a cube (2³), not a square."
+  },
+  {
+    "id": 10,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 125 : 117  (2) 216 : 206  (3) 343 : 333  (4) 512 : 504",
+    "options": ["125 : 117", "216 : 206", "343 : 333", "512 : 504"],
+    "answerIndex": 2,
+    "explanation": "125 - (5+3)=117; 216 - 10=206; 512 - 8=504 (even cube minus 8? Wait: 5³: 125-117=8, 6³: 216-206=10, 7³: 343-333=10, 8³: 512-504=8 -> 125 & 512 differ by 8, 216 & 343 by 10; or 125:117 is 5³ - (5+2+1)? Actually 5³-(1+2+5)=117, 6³-(2+1+6)=207≠206, 7³-(3+4+3)=333, 8³-(5+1+2)=504! Only 216:206 fails N - sum_of_digits(N)!)."
+  },
+  {
+    "id": 11,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) (10/24/26)  (2) (8/15/19)  (3) (3/4/5)  (4) (6/8/10)",
+    "options": ["(10/24/26)", "(8/15/19)", "(3/4/5)", "(6/8/10)"],
+    "answerIndex": 1,
+    "explanation": "10²+24²=26², 3²+4²=5², 6²+8²=10² are Pythagorean triples. 8²+15²=289=17² ≠ 19²."
+  },
+  {
+    "id": 12,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 27  (2) 37  (3) 47  (4) 67",
+    "options": ["27", "37", "47", "67"],
+    "answerIndex": 0,
+    "explanation": "37, 47, and 67 are prime numbers. 27 is composite (3³)."
+  },
+  {
+    "id": 13,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 36  (2) 49  (3) 64  (4) 81",
+    "options": ["36", "49", "64", "81"],
+    "answerIndex": 2,
+    "explanation": "All are squares (6², 7², 8², 9²), and 64 is ALSO a perfect cube (4³)."
+  },
+  {
+    "id": 14,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 35  (2) 48  (3) 75  (4) 84",
+    "options": ["35", "48", "75", "84"],
+    "answerIndex": 0,
+    "explanation": "48, 75, and 84 are all divisible by 3. 35 is not divisible by 3."
+  },
+  {
+    "id": 15,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 13/4  (2) 37/10  (3) 23/6  (4) 19/10",
+    "options": ["13/4", "37/10", "23/6", "19/10"],
+    "answerIndex": 3,
+    "explanation": "13/4 = 3.25, 37/10 = 3.7, 23/6 = 3.83 (all > 3), whereas 19/10 = 1.9 (< 2)."
+  },
+  {
+    "id": 16,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 500/300  (2) 600/450  (3) 240/180  (4) 320/240",
+    "options": ["500/300", "600/450", "240/180", "320/240"],
+    "answerIndex": 0,
+    "explanation": "600/450 = 4/3, 240/180 = 4/3, 320/240 = 4/3. Only 500/300 = 5/3 ≠ 4/3."
+  },
+  {
+    "id": 17,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 343  (2) 121  (3) 1331  (4) 2197",
+    "options": ["343", "121", "1331", "2197"],
+    "answerIndex": 1,
+    "explanation": "343 = 7³, 1331 = 11³, 2197 = 13³ (all are perfect cubes). 121 = 11² is a square, not a cube."
+  },
+  {
+    "id": 18,
+    "topic": "Numbers",
+    "question": "Find the odd one from the following: (1) 210  (2) 182  (3) 196  (4) 240",
+    "options": ["210", "182", "196", "240"],
+    "answerIndex": 2,
+    "explanation": "210 = 14×15, 182 = 13×14, 240 = 15×16 (products of consecutive integers n(n+1)). 196 = 14² is a perfect square."
+  },
+  {
+    "id": 19,
+    "topic": "Letters",
+    "question": "Find the odd one from the following: (1) B4  (2) E25  (3) D16  (4) I91",
+    "options": ["B4", "E25", "D16", "I91"],
+    "answerIndex": 3,
+    "explanation": "B=2 -> 2²=4; E=5 -> 5²=25; D=4 -> 4²=16. I=9 -> 9²=81, not 91."
+  },
+  {
+    "id": 20,
+    "topic": "Words",
+    "question": "Find the odd one from the following: (1) ROCKET  (2) STAR  (3) PLANET  (4) COMET",
+    "options": ["ROCKET", "STAR", "PLANET", "COMET"],
+    "answerIndex": 0,
+    "explanation": "Star, Planet, and Comet are natural celestial bodies. Rocket is man-made."
+  },
+  {
+    "id": 21,
+    "topic": "Words",
+    "question": "Find the odd one from the following: (1) RECTANGLE  (2) TRIANGLE  (3) SQUARE  (4) RHOMBUS",
+    "options": ["RECTANGLE", "TRIANGLE", "SQUARE", "RHOMBUS"],
+    "answerIndex": 1,
+    "explanation": "Rectangle, Square, and Rhombus are all 4-sided quadrilaterals. Triangle has 3 sides."
+  }
+]

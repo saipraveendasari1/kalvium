@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "topic": "Profit & Loss",
+    "question": "I had enough money to purchase 40 apples or 50 oranges. I decided to spend only 80% of the money and purchased 20 oranges and some apples. How many apples can I purchase?",
+    "options": ["10", "12", "16", "24"],
+    "answerIndex": 2,
+    "explanation": "Let total money = 200. Apple = 5, Orange = 4. 80% of 200 = 160. 20 oranges cost 20×4 = 80. Remaining = 80 -> 80/5 = 16 apples."
+  },
+  {
+    "id": 2,
+    "topic": "Discount",
+    "question": "A trader makes a profit of 60% on an article by selling it after allowing a discount of 20%. If he allows a discount of 60%, then he makes:",
+    "options": ["Profit of 20%", "Loss of 20%", "Profit of 10%", "Loss of 10%"],
+    "answerIndex": 1,
+    "explanation": "Let CP = 100. SP1 = 160 at 20% discount -> MP = 160 / 0.8 = 200. At 60% discount, SP2 = 200 × 0.4 = 80 -> Loss of 20%."
+  },
+  {
+    "id": 3,
+    "topic": "Profit & Loss",
+    "question": "A trader marks an article 20% above its cost price. What percent of discount should he allow so that there is neither profit nor loss?",
+    "options": ["16 2/3%", "20%", "15%", "13 1/3%"],
+    "answerIndex": 0,
+    "explanation": "Let CP = 100, MP = 120. To sell at SP = 100, Discount = 20 on 120 = (20/120)×100 = 16 2/3%."
+  },
+  {
+    "id": 4,
+    "topic": "Profit & Loss",
+    "question": "A man sold his computer at a loss of 5%. Had he sold it for Rs. 2250 more, he would have made a profit of 10%. What is the cost price of his computer?",
+    "options": ["Rs. 15,000", "Rs. 16,000", "Rs. 20,000", "Rs. 24,000"],
+    "answerIndex": 0,
+    "explanation": "Difference from -5% to +10% is 15% of CP = 2250 -> CP = 2250 / 0.15 = Rs. 15,000."
+  },
+  {
+    "id": 5,
+    "topic": "Profit & Loss",
+    "question": "By selling 160 calculators, an electronic dealer makes a profit equal to the selling price of 30 calculators. Find his profit percentage.",
+    "options": ["18 3/4%", "20%", "23 1/13%", "15 15/19%"],
+    "answerIndex": 2,
+    "explanation": "160 SP - 160 CP = 30 SP -> 130 SP = 160 CP -> Profit% = (30 / 130) × 100 = 23 1/13%."
+  },
+  {
+    "id": 6,
+    "topic": "Profit & Loss",
+    "question": "Profit earned by selling an article for Rs. 1,060 is 20% more than the loss incurred by selling the article for Rs. 950. At what price should the article be sold to earn 20% profit?",
+    "options": ["Rs. 980", "Rs. 1080", "Rs. 1200", "Rs. 1800"],
+    "answerIndex": 2,
+    "explanation": "1060 - CP = 1.2(CP - 950) -> 2.2 CP = 2200 -> CP = 1000. For 20% profit: SP = 1000 × 1.2 = Rs. 1200."
+  },
+  {
+    "id": 7,
+    "topic": "False Weight",
+    "question": "A dishonest dealer uses a scale of 90 cm instead of a metre scale and claims to sell at cost price. His profit percent is:",
+    "options": ["9 1/9%", "10 1/9%", "11 1/9%", "12%"],
+    "answerIndex": 2,
+    "explanation": "Profit% = [Error / (True - Error)] × 100 = (10 / 90) × 100 = 11 1/9%."
+  },
+  {
+    "id": 8,
+    "topic": "Same SP Trap",
+    "question": "A shopkeeper sells two watches for Rs. 308 each. On one he gets 12% profit and on the other he gets 12% loss. His profit or loss in the entire transaction was:",
+    "options": ["Neither profit nor loss", "1 11/25% loss", "1 11/25% profit", "3 2/25% loss"],
+    "answerIndex": 1,
+    "explanation": "Same SP with p% profit and p% loss always gives overall loss = (p² / 100)% = (144 / 100)% = 1 11/25% loss."
+  },
+  {
+    "id": 9,
+    "topic": "Partnership",
+    "question": "A, B, C started a business by investing Rs. 1,20,000, Rs. 1,35,000, and Rs. 1,50,000 respectively. Find the share of A out of an annual profit of Rs. 56,700.",
+    "options": ["Rs. 16,800", "Rs. 18,900", "Rs. 21,000", "Rs. 15,400"],
+    "answerIndex": 0,
+    "explanation": "Ratio = 120 : 135 : 150 = 8 : 9 : 10 (sum = 27). A's share = (8/27) × 56,700 = Rs. 16,800."
+  },
+  {
+    "id": 10,
+    "topic": "Partnership",
+    "question": "A, B, C enter into partnership. A invests 3 times as much as B invests, and B invests 2/3 of what C invests. At the end of the year the profit earned is Rs. 6600. What is the share of B?",
+    "options": ["Rs. 1200", "Rs. 1800", "Rs. 2400", "Rs. 3600"],
+    "answerIndex": 0,
+    "explanation": "Let C = 3 -> B = 2 -> A = 6. Ratio A:B:C = 6:2:3 (sum = 11). B's share = (2/11) × 6600 = Rs. 1200."
+  },
+  {
+    "id": 11,
+    "topic": "Same SP Trap",
+    "question": "A man sells two flats at Rs. 1.995 lakhs each. On one he gains 5% and on the other he loses 5%. His gain or loss percent in the whole transaction is:",
+    "options": ["0.25% loss", "0.25% gain", "2.5% loss", "25% loss"],
+    "answerIndex": 0,
+    "explanation": "Loss% = p² / 100 = 5² / 100 = 0.25% loss."
+  },
+  {
+    "id": 12,
+    "topic": "Same SP Trap",
+    "question": "A house and a shop were sold for Rs. 1 lakh each. The house resulted in 20% loss whereas the shop resulted in 20% profit. The entire transaction resulted in:",
+    "options": ["No loss, no gain", "Loss of Rs. 1/12 lakh", "Loss of Rs. 1/18 lakh", "Gain of Rs. 1/24 lakh"],
+    "answerIndex": 1,
+    "explanation": "Absolute loss = (2 × p² × X) / (100² - p²) = (2 × 400 × 1) / (10000 - 400) = 800 / 9600 = Rs. 1/12 lakh loss."
+  },
+  {
+    "id": 13,
+    "topic": "Discount",
+    "question": "If a company sells a car with MP of Rs. 2,72,000 and gives a discount of 4% on Rs. 2,00,000 and 2.5% on the remaining Rs. 72,000, the actual price charged is:",
+    "options": ["Rs. 2,50,000", "Rs. 2,55,000", "Rs. 2,60,100", "Rs. 2,62,200"],
+    "answerIndex": 3,
+    "explanation": "Discount = 4% of 2,00,000 (8,000) + 2.5% of 72,000 (1,800) = 9,800. Price = 2,72,000 - 9,800 = Rs. 2,62,200."
+  },
+  {
+    "id": 14,
+    "topic": "Discount",
+    "question": "The price of a VCR is marked at Rs. 12,000. If successive discounts of 15%, 10% and 5% are allowed, at what price does the customer buy?",
+    "options": ["Rs. 8,400", "Rs. 8,271", "Rs. 8,856", "None of these"],
+    "answerIndex": 3,
+    "explanation": "12000 × 0.85 × 0.90 × 0.95 = Rs. 8,721 (not listed -> None of these)."
+  },
+  {
+    "id": 15,
+    "topic": "Discount",
+    "question": "The price of an article is raised by 30% and then two successive discounts of 10% each are allowed. Ultimately, the price of the article is:",
+    "options": ["Decreased by 5.3%", "Increased by 3%", "Increased by 5.3%", "Increased by 10%"],
+    "answerIndex": 2,
+    "explanation": "100 × 1.30 × 0.90 × 0.90 = 105.3 -> Increased by 5.3%."
+  },
+  {
+    "id": 16,
+    "topic": "Discount",
+    "question": "At what price should a shopkeeper mark a radio that costs him Rs. 1200 so that he may offer a 20% discount on MP and still make a 25% profit?",
+    "options": ["Rs. 1675", "Rs. 1875", "Rs. 1900", "Rs. 2025"],
+    "answerIndex": 1,
+    "explanation": "SP = 1200 × 1.25 = 1500. Since SP = 80% of MP -> MP = 1500 / 0.8 = Rs. 1875."
+  },
+  {
+    "id": 17,
+    "topic": "Partnership",
+    "question": "A and B invest in a business in the ratio 3 : 2. If 5% of the total profit goes to charity and A's share is Rs. 855, the total profit is:",
+    "options": ["Rs. 1425", "Rs. 1500", "Rs. 1537.50", "Rs. 2000"],
+    "answerIndex": 1,
+    "explanation": "A's share (3/5 of 95% of Total) = 855 -> 0.57 × Total = 855 -> Total = Rs. 1500."
+  },
+  {
+    "id": 18,
+    "topic": "Partnership",
+    "question": "If 4(A's capital) = 6(B's capital) = 10(C's capital), then out of a profit of Rs. 4650, C will receive:",
+    "options": ["Rs. 900", "Rs. 1200", "Rs. 1300", "Rs. 1500"],
+    "answerIndex": 0,
+    "explanation": "4A = 6B = 10C = 60 -> A:B:C = 15 : 10 : 6 (sum = 31). C's share = (6/31) × 4650 = Rs. 900."
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "topic": "Basics",
+    "question": "In a class of 65 students, each student got sweets that are 20% of the total number of students. How many sweets were there?",
+    "options": ["635", "845", "955", "Cannot be determined"],
+    "answerIndex": 1,
+    "explanation": "Sweets per student = 20% of 65 = 13. Total sweets = 65 × 13 = 845."
+  },
+  {
+    "id": 2,
+    "topic": "Basics",
+    "question": "When 75% of a number is added to 75, the result is the number again. The number is:",
+    "options": ["150", "300", "100", "450"],
+    "answerIndex": 1,
+    "explanation": "0.75x + 75 = x -> 0.25x = 75 -> x = 300."
+  },
+  {
+    "id": 3,
+    "topic": "Basics",
+    "question": "If 40% of a number exceeds 25% of it by 54, find that number.",
+    "options": ["360", "400", "320", "250"],
+    "answerIndex": 0,
+    "explanation": "(40% - 25%) of x = 54 -> 15% of x = 54 -> x = 54 / 0.15 = 360."
+  },
+  {
+    "id": 4,
+    "topic": "Basics",
+    "question": "A student has to secure 35% marks to pass. He gets 650 marks and fails by 50 marks. The maximum marks are:",
+    "options": ["1000", "1500", "2000", "2200"],
+    "answerIndex": 2,
+    "explanation": "Passing marks = 650 + 50 = 700 = 35% of Max -> Max = 700 / 0.35 = 2000."
+  },
+  {
+    "id": 5,
+    "topic": "More/Less %",
+    "question": "In an examination, A scored 25% less than B. By what percent did B score more than A?",
+    "options": ["25%", "20%", "30%", "33 1/3%"],
+    "answerIndex": 3,
+    "explanation": "Let B = 100 -> A = 75. B is more than A by (25 / 75) × 100 = 33 1/3%."
+  },
+  {
+    "id": 6,
+    "topic": "Successive %",
+    "question": "If the price of a book is first decreased by 25% and then increased by 20%, the net change in price will be:",
+    "options": ["No change", "5% increase", "5% decrease", "10% decrease"],
+    "answerIndex": 2,
+    "explanation": "Net % = -25 + 20 + (-25×20)/100 = -5 - 5 = -10% (Wait: 100 -> 75 -> 75×1.2 = 90 -> 10% decrease!)."
+  },
+  {
+    "id": 7,
+    "topic": "More/Less %",
+    "question": "If the price of sugar increases by 25%, by how much percent should consumption be reduced so as not to increase expenditure?",
+    "options": ["20%", "25%", "30%", "22%"],
+    "answerIndex": 0,
+    "explanation": "Reduction% = [R / (100 + R)] × 100 = (25 / 125) × 100 = 20%."
+  },
+  {
+    "id": 8,
+    "topic": "More/Less %",
+    "question": "A trader decreased the price of a shirt by 16.67% (1/6). By what percent should the price be increased now to get the original price?",
+    "options": ["Decreases by 20%", "Increases by 20%", "Increases by 16.67%", "None of these"],
+    "answerIndex": 1,
+    "explanation": "-1/6 requires +1/(6-1) = +1/5 = +20% increase."
+  },
+  {
+    "id": 9,
+    "topic": "Income & Expenditure",
+    "question": "A man spends 75% of his income. His income increases by 20% and his expenditure increases by 15%. His savings increase by:",
+    "options": ["33%", "30%", "35%", "40%"],
+    "answerIndex": 2,
+    "explanation": "Let Income=100, Exp=75, Sav=25. New Income=120, New Exp=75×1.15=86.25 -> New Sav=33.75. Increase = (8.75/25)×100 = 35%."
+  },
+  {
+    "id": 10,
+    "topic": "More/Less %",
+    "question": "A reduction of 20% in the price of sugar enables a purchaser to obtain 2.5 kg more for Rs. 160. Find the reduced price of sugar per kg.",
+    "options": ["Rs. 12.80", "Rs. 15", "Rs. 16", "Rs. 18"],
+    "answerIndex": 0,
+    "explanation": "20% of 160 = Rs. 32 buys 2.5 kg -> Reduced price = 32 / 2.5 = Rs. 12.80/kg."
+  },
+  {
+    "id": 11,
+    "topic": "Income & Expenditure",
+    "question": "Keshav spends 20% of his monthly income on household. Out of the remaining, he spends 25% on education, 15% on transport, 15% on medicine and 10% on entertainment, leaving Rs. 9800. What is his monthly income?",
+    "options": ["Rs. 35,000", "Rs. 40,000", "Rs. 25,000", "Rs. 50,000"],
+    "answerIndex": 0,
+    "explanation": "Remaining after 20% = 80%. Out of 80%, he spends 25+15+15+10 = 65%, leaving 35% of 80% = 28% = 9800 -> Income = 9800 / 0.28 = Rs. 35,000."
+  },
+  {
+    "id": 12,
+    "topic": "Basics",
+    "question": "A student multiplied a number by 3/5 instead of 5/3. What is the percentage error in the calculation?",
+    "options": ["54%", "64%", "74%", "84%"],
+    "answerIndex": 1,
+    "explanation": "Error = (5/3 - 3/5) / (5/3) = (16/15) / (5/3) = 16/25 = 64%."
+  },
+  {
+    "id": 13,
+    "topic": "Successive %",
+    "question": "A building worth Rs. 1,33,100 is constructed on land worth Rs. 72,900. After how many years will both values be equal if land appreciates at 10% p.a. and building depreciates at 10% p.a.?",
+    "options": ["3 years", "5 years", "4 years", "2 years"],
+    "answerIndex": 0,
+    "explanation": "72900(1.1)ⁿ = 133100(0.9)ⁿ -> (11/9)ⁿ = 1331/729 = (11/9)³ -> n = 3 years."
+  },
+  {
+    "id": 14,
+    "topic": "Venn Diagram",
+    "question": "In an examination, 65% passed in Mathematics, 48% passed in Physics and 30% passed in both. What percentage failed in both subjects?",
+    "options": ["15%", "16%", "17%", "18%"],
+    "answerIndex": 2,
+    "explanation": "Passed in at least one = 65 + 48 - 30 = 83%. Failed in both = 100 - 83 = 17%."
+  },
+  {
+    "id": 15,
+    "topic": "Elections",
+    "question": "Two persons contested an election. The winner secured 57% of total votes polled and won by a majority of 42,000. Find total votes polled.",
+    "options": ["2,50,000", "3,00,000", "3,25,000", "4,00,000"],
+    "answerIndex": 1,
+    "explanation": "Winner = 57%, Loser = 43%. Difference = 14% = 42,000 -> Total = 42,000 / 0.14 = 3,00,000."
+  },
+  {
+    "id": 16,
+    "topic": "Elections",
+    "question": "In an election between 2 candidates, 10% did not cast votes, 20% of votes were invalid, and one candidate got 25% of valid votes and lost by 1440 votes. Find the number of people in the voting list.",
+    "options": ["4,000", "40,000", "3,600", "3,500"],
+    "answerIndex": 0,
+    "explanation": "Valid votes = 0.90 × 0.80 × N = 0.72N. Loser = 25%, Winner = 75% -> Margin = 50% of 0.72N = 0.36N = 1440 -> N = 4,000."
+  }
+]

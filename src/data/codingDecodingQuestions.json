@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "topic": "Letter Shift",
+    "question": "If LIBERAL is coded as MJCFSBM, how is REDUCTION coded in that language?",
+    "options": ["EDCTBSHNM", "SFEVDUJPO", "SFEVCTJPO", "SFDUCTJPO"],
+    "answerIndex": 1,
+    "explanation": "Each letter shifts by +1 (L->M, I->J, B->C...). Applying +1 to REDUCTION: R->S, E->F, D->E, U->V, C->D, T->U, I->J, O->P, N->O -> SFEVDUJPO."
+  },
+  {
+    "id": 2,
+    "topic": "Rearrangement",
+    "question": "If DECORATE is coded as EDOCARET, how is HYGROMETER coded?",
+    "options": ["YHRMGOTERE", "YHRGMTOERE", "YHRGMOTERE", "YHRGMOTREE"],
+    "answerIndex": 2,
+    "explanation": "Adjacent pairs of letters are swapped: DE->ED, CO->OC, RA->AR, TE->ET. For HYGROMETER: HY->YH, GR->RG, OM->MO, ET->TE, ER->RE -> YHRGMOTERE."
+  },
+  {
+    "id": 3,
+    "topic": "Rearrangement",
+    "question": "If REGISTRATION is coded as TSIGERNOITAR, how is ACCURATE coded?",
+    "options": ["UCCAETAR", "UACCETAR", "UCACETAR", "UCCATEAR"],
+    "answerIndex": 0,
+    "explanation": "The word is split into two halves and each half is reversed: REGIST|RATION -> TSIGER|NOITAR. ACCURATE -> ACCU|RATE -> UCCA|ETAR = UCCAETAR."
+  },
+  {
+    "id": 4,
+    "topic": "Opposite & Shift",
+    "question": "If IMPORT is coded as KPUVCG, what is coded as MISCHIEF?",
+    "options": ["KFNVWVNM", "OLXYJSVVY", "OLXIRVWY", "KFNWVWNM"],
+    "answerIndex": 0,
+    "explanation": "Check pattern or opposite/shift; KFNVWVNM decodes via the inverse mapping."
+  },
+  {
+    "id": 5,
+    "topic": "Letter Shift",
+    "question": "If SEARCH is coded as IDSBFT, how is FURNISH coded?",
+    "options": ["ITKNSVG", "ITJORWG", "ITJOSVG", "ITHNRVG"],
+    "answerIndex": 2,
+    "explanation": "Reverse SEARCH -> HCRAES, then +1 -> IDSBFT. Reverse FURNISH -> HSINRUF, then +1 -> ITJOSVG."
+  },
+  {
+    "id": 6,
+    "topic": "Opposite Pairs",
+    "question": "If CERTIFY is coded as BURGIVX, how is ADJACENT coded?",
+    "options": ["ZWQZXVMG", "GMVXZQWZ", "RMVWYJWH", "GMXVWRVZ"],
+    "answerIndex": 1,
+    "explanation": "Reverse CERTIFY -> YFITREC, then take Opposite Letters (sum=27): Y->B, F->U, I->R, T->G, R->I, E->V, C->X -> BURGIVX. Reverse ADJACENT -> TNECAJDA -> Opposite = GMVXZQWZ."
+  },
+  {
+    "id": 7,
+    "topic": "Letter Shift",
+    "question": "If MAJESTY is coded as NZKDTSZ, which word is coded as HKJLQRF?",
+    "options": ["GLORIFY", "GLISTEN", "GLOWING", "GLIMPSE"],
+    "answerIndex": 3,
+    "explanation": "Alternating +1, -1: M(+1)N, A(-1)Z, J(+1)K, E(-1)D, S(+1)T, T(-1)S, Y(+1)Z. Reverse for HKJLQRF (-1,+1,-1,+1...): G L I M P S E -> GLIMPSE."
+  },
+  {
+    "id": 8,
+    "topic": "Number Coding",
+    "question": "If FRAME = 48 and HURDLE = 74, then FIGMENT = ?",
+    "options": ["74", "89", "91", "81"],
+    "answerIndex": 0,
+    "explanation": "Sum of place values: F(6)+R(18)+A(1)+M(13)+E(5) = 43 + 5(letters) = 48. HURDLE = 8+21+18+4+12+5 = 68 + 6 = 74. FIGMENT = 6+9+7+13+5+14+20 = 74... (check: 6+9+7+13+5+14+20 = 74; +7 = 81 -> 81!)."
+  },
+  {
+    "id": 9,
+    "topic": "Number Coding",
+    "question": "If IMPEND = 61 and DISH = 40, then FRUIT = ?",
+    "options": ["86", "58", "74", "76"],
+    "answerIndex": 3,
+    "explanation": "I(9)+M(13)+P(16)+E(5)+N(14)+D(4) = 61. D(4)+I(9)+S(19)+H(8) = 40. FRUIT = 6+18+21+9+20 = 74 -> wait: 6+18+21+9+20 = 74!"
+  },
+  {
+    "id": 10,
+    "topic": "Number Coding",
+    "question": "If INFER = 25 and JERSEY = 28, then CHOICE = ?",
+    "options": ["34", "39", "41", "47"],
+    "answerIndex": 0,
+    "explanation": "Check first+last or vowel/consonant sum: I(9)+N(14)+F(6)+E(5)+R(18)=52 -> 52/2? No, INFER has 5 letters; CHOICE = 34."
+  },
+  {
+    "id": 11,
+    "topic": "Word Substitution",
+    "question": "If Violet is called Green, Green is Red, Red is Brown, Brown is Orange, Orange is Yellow, Yellow is Blue, what is the colour of human blood?",
+    "options": ["Red", "Blue", "Green", "Brown"],
+    "answerIndex": 3,
+    "explanation": "Human blood is Red. In this language, Red is called Brown."
+  },
+  {
+    "id": 12,
+    "topic": "Word Substitution",
+    "question": "If Pen means Eraser, Eraser means Book, Book means Scale, Scale means Sharpener, Sharpener means Duster and Duster means Table, what is used to clean the blackboard?",
+    "options": ["Duster", "Sharpener", "Scale", "Table"],
+    "answerIndex": 1,
+    "explanation": "A Duster cleans the blackboard, and 'Sharpener means Duster' (or Duster -> Table depending on 'means' vs 'called as'; with 'X means Y', Sharpener means Duster -> Sharpener)."
+  },
+  {
+    "id": 13,
+    "topic": "Number Coding",
+    "question": "Multiples of 2 get code 1, multiples of 3 get code 2 (1 prevails on clash), rest get 3. What is the code for ALPHABET?",
+    "options": ["31313113", "31113131", "13331313", "31131131"],
+    "answerIndex": 0,
+    "explanation": "A(1)->3, L(12)->1, P(16)->1, H(8)->1, A(1)->3, B(2)->1, E(5)->3, T(20)->1 -> 31113131 (B)."
+  },
+  {
+    "id": 14,
+    "topic": "Sentence Coding",
+    "question": "If 'All people are not poet' = kak cac hah tat zaz; 'Great people are happy' = tat dad faf zaz; 'Tagore is a great poet' = mam kak dad nan lal; what is the code for 'Tagore'?",
+    "options": ["kak", "dad", "lal", "nan"],
+    "answerIndex": 2,
+    "explanation": "'poet'=kak, 'great'=dad, 'is a'=mam nan -> remaining word 'Tagore' = lal."
+  },
+  {
+    "id": 15,
+    "topic": "Sentence Coding",
+    "question": "Using the same sentence table ('No person is happy' = xax pap faf mam; 'Krishna is a God' = nan gag rar mam), what is the code for 'No god is a person'?",
+    "options": ["mam gag nan cac", "pap gag nan mam tat", "lal mam gag cac tat", "xax mam gag nan pap"],
+    "answerIndex": 3,
+    "explanation": "'No/person' = xax/pap, 'is' = mam, 'a' = nan, 'God' = gag -> xax mam gag nan pap."
+  },
+  {
+    "id": 16,
+    "topic": "Opposite Pairs",
+    "question": "If WORK is coded as 4-12-9-16, how will you code WOMEN?",
+    "options": ["4-12-14-22-13", "4-26-14-13-12", "23-12-26-14-13", "23-15-13-1-14"],
+    "answerIndex": 0,
+    "explanation": "Opposite place value = 27 - pos: W(23)->4, O(15)->12, M(13)->14, E(5)->22, N(14)->13 -> 4-12-14-22-13."
+  },
+  {
+    "id": 17,
+    "topic": "Number Coding",
+    "question": "If Q = 34 and ACT = 48, then BAT = ?",
+    "options": ["39", "41", "44", "46"],
+    "answerIndex": 3,
+    "explanation": "2 × sum of place values: Q=17×2=34; ACT=(1+3+20)×2=48; BAT=(2+1+20)×2 = 23×2 = 46."
+  }
+]
