@@ -63,8 +63,8 @@ export default function MySubjectsLanding({
           iconColor: '#8b5cf6',
           iconBg: 'rgba(139, 92, 246, 0.12)',
           description:
-            'Quantitative Aptitude & Logical Reasoning topics including Calendars (odd days, modulo solvers, Mod 7 & 4 lab, and practice tests).',
-          tag: '1 Topic Active',
+            'Quantitative Aptitude & Logical Reasoning topics including Calendars and Clocks with animated visuals, solvers, and practice tests.',
+          tag: '2 Topics Active',
           isDevOps: false,
           isOthers: true,
           badge: 'Topics Available'

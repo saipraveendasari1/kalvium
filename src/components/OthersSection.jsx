@@ -4,12 +4,14 @@ import {
   Sparkles,
   Brain,
   Calendar,
+  Clock,
   ArrowRight,
   ArrowLeft,
   ChevronRight,
   BookOpen
 } from 'lucide-react';
 import CalendarsModule from './calendars/CalendarsModule';
+import ClocksModule from './clocks/ClocksModule';
 
 export default function OthersSection({ onSwitchToDevOps }) {
   const [selectedTopic, setSelectedTopic] = useState(null); // null | 'calendars'
@@ -24,11 +26,24 @@ export default function OthersSection({ onSwitchToDevOps }) {
       description:
         'Master odd days, leap year rules, century codes, date & modulo solvers, Mod 7 & 4 playground, and 25+ exam-style practice questions.',
       features: ['Lecture Notes', 'Date & Modulo Solver', 'Practice Test & Mistakes', 'Mod 7 & 4 Lab']
+    },
+    {
+      id: 'clocks',
+      title: 'Clocks',
+      tag: 'Quantitative Aptitude • Animated',
+      icon: Clock,
+      color: '#0ea5e9',
+      description:
+        'Interactive animated SVG clocks for hand speeds, angle & reflex angle formulas, mirror images, 0°/90°/180° positions, striking intervals, and faulty clocks.',
+      features: ['Animated Lecture', 'Angle & Mirror Solver', 'Practice Test (20 Qs)', 'Faulty & Striking Lab']
     }
   ];
 
-  // If a topic (Calendars) is open, render it with a breadcrumb back to Aptitude Topics
-  if (selectedTopic === 'calendars') {
+  const activeTopicObj = topics.find((t) => t.id === selectedTopic);
+
+  // If a topic (Calendars or Clocks) is open, render it with a breadcrumb back to Aptitude Topics
+  if (selectedTopic && activeTopicObj) {
+    const ActiveIcon = activeTopicObj.icon;
     return (
       <div style={{ paddingBottom: '60px' }}>
         {/* Breadcrumb & Back Bar */}
@@ -67,8 +82,8 @@ export default function OthersSection({ onSwitchToDevOps }) {
             </button>
             <ChevronRight size={14} color="var(--text-dim)" />
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--text-main)', fontWeight: 800 }}>
-              <Calendar size={14} color="#6366f1" />
-              <span>Calendars</span>
+              <ActiveIcon size={14} color={activeTopicObj.color} />
+              <span>{activeTopicObj.title}</span>
             </span>
           </div>
 
@@ -93,7 +108,8 @@ export default function OthersSection({ onSwitchToDevOps }) {
           </button>
         </div>
 
-        <CalendarsModule />
+        {selectedTopic === 'calendars' && <CalendarsModule />}
+        {selectedTopic === 'clocks' && <ClocksModule />}
       </div>
     );
   }
@@ -175,7 +191,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
               fontWeight: 700
             }}
           >
-            {topics.length} Topic Active
+            {topics.length} Topics Active
           </span>
         </div>
 
