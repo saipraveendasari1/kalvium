@@ -7,6 +7,7 @@ import {
   Clock,
   Compass,
   Users,
+  TrendingUp,
   ArrowRight,
   ArrowLeft,
   ChevronRight,
@@ -16,6 +17,7 @@ import CalendarsModule from './calendars/CalendarsModule';
 import ClocksModule from './clocks/ClocksModule';
 import DirectionsModule from './directions/DirectionsModule';
 import BloodRelationsModule from './blood-relations/BloodRelationsModule';
+import InterestModule from './interest/InterestModule';
 
 export default function OthersSection({ onSwitchToDevOps }) {
   const [selectedTopic, setSelectedTopic] = useState(null); // null | 'calendars'
@@ -60,6 +62,16 @@ export default function OthersSection({ onSwitchToDevOps }) {
       description:
         'Animated Square (Male) & Circle (Female) family trees with married bonds, sibling levels, generation ladders, custom tree builder, and 20 exam questions.',
       features: ['□/○ Tree Notation', 'Family Tree Builder', 'Pointing Decoder', 'Practice Test (20 Qs)']
+    },
+    {
+      id: 'interest',
+      title: 'Simple & Compound Interest',
+      tag: 'Session 09 • Quantitative Aptitude',
+      icon: TrendingUp,
+      color: '#f59e0b',
+      description:
+        'Animated SI vs CI growth charts, annual/half-yearly/quarterly compounding, 2-year & 3-year difference shortcuts, and 27 exam questions.',
+      features: ['Growth Charts', 'SI vs CI Calculator', 'Difference Shortcuts', 'Practice Test (27 Qs)']
     }
   ];
 
@@ -136,6 +148,7 @@ export default function OthersSection({ onSwitchToDevOps }) {
         {selectedTopic === 'clocks' && <ClocksModule />}
         {selectedTopic === 'directions' && <DirectionsModule />}
         {selectedTopic === 'blood-relations' && <BloodRelationsModule />}
+        {selectedTopic === 'interest' && <InterestModule />}
       </div>
     );
   }

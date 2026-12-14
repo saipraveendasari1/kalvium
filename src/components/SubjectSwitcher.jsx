@@ -18,7 +18,7 @@ export default function SubjectSwitcher({ activeSubject, setActiveSubject }) {
       id: 'others',
       title: 'Aptitude',
       subtitle: 'Quantitative Aptitude, Topics & Practice',
-      badge: '4 Topics Active',
+      badge: '5 Topics Active',
       icon: Brain,
       activeColor: '#8b5cf6',
       activeGradient: 'linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%)',
