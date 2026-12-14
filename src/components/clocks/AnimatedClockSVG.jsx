@@ -58,6 +58,11 @@ export default function AnimatedClockSVG({
 
   const arcPath = showAngleArc ? buildArcPath(hourAngle, minAngle, 48, showReflexArc) : '';
 
+  const hourTip = polarToCartesian(hourAngle, 50);
+  const hourTail = polarToCartesian(hourAngle + 180, 10);
+  const minTip = polarToCartesian(minAngle, 74);
+  const minTail = polarToCartesian(minAngle + 180, 14);
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
       <svg
@@ -162,38 +167,26 @@ export default function AnimatedClockSVG({
         })}
 
         {/* Hour Hand */}
-        <motion.g
-          animate={{ rotate: hourAngle }}
-          transition={{ type: 'spring', stiffness: 120, damping: 18 }}
-          style={{ transformOrigin: `${cx}px ${cy}px` }}
-        >
-          <line
-            x1={cx}
-            y1={cy + 8}
-            x2={cx}
-            y2={cy - 50}
-            stroke="#4f46e5"
-            strokeWidth="6.5"
-            strokeLinecap="round"
-          />
-        </motion.g>
+        <line
+          x1={hourTail.x}
+          y1={hourTail.y}
+          x2={hourTip.x}
+          y2={hourTip.y}
+          stroke="#4f46e5"
+          strokeWidth="6.5"
+          strokeLinecap="round"
+        />
 
         {/* Minute Hand */}
-        <motion.g
-          animate={{ rotate: minAngle }}
-          transition={{ type: 'spring', stiffness: 120, damping: 18 }}
-          style={{ transformOrigin: `${cx}px ${cy}px` }}
-        >
-          <line
-            x1={cx}
-            y1={cy + 12}
-            x2={cx}
-            y2={cy - 74}
-            stroke="#0ea5e9"
-            strokeWidth="4.5"
-            strokeLinecap="round"
-          />
-        </motion.g>
+        <line
+          x1={minTail.x}
+          y1={minTail.y}
+          x2={minTip.x}
+          y2={minTip.y}
+          stroke="#0ea5e9"
+          strokeWidth="4.5"
+          strokeLinecap="round"
+        />
 
         {/* Center Pivot */}
         <circle cx={cx} cy={cy} r="6" fill="#6366f1" stroke="#ffffff" strokeWidth="2" />
